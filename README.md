@@ -33,15 +33,17 @@ Both uploaded weight files were verified against their local byte sizes and SHA-
 
 This experiment jointly fine-tunes DiT LoRA and the Wan VAE decoder, initialized from DVD + DINO step 2,500. DiT base weights, DINO backbone/adapters, VAE encoder and post-quant convolution remain frozen. Training uses 384 × 672 RGB, a global batch size of 16, learning rate 1e-6, and a pixel-space inverse-depth objective: masked percentile-normalized L1 + 2 × multiscale gradient loss, without virtual-normal or latent loss. The six training domains are listed below.
 
-**The evaluated baseline is frozen DVD + DINO step 2,500 with the original VAE decoder, not the original DVD 1.1 download above.** Both branches receive identical 384 × 672 inputs. Evaluation clamps decoded channels to [-1, 1], averages channels, bilinearly resizes the score to native ground-truth resolution, and applies the same ground-truth-based inverse-depth affine alignment. These are aligned relative-depth metrics, not unaligned metric-depth results.
+The table below compares the **original, unmodified DVD 1.1** with the uploaded optimized step-15,500 checkpoint. No DVD + DINO intermediate baseline is shown.
 
-| Dataset | Images | Baseline AbsRel ↓ | Step 15,500 AbsRel ↓ | AbsRel reduction | Baseline δ1 ↑ | Step 15,500 δ1 ↑ | Baseline RMSE ↓ | Step 15,500 RMSE ↓ |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| KITTI | 652 | 0.077496 | 0.072954 | 5.86% | 0.931956 | 0.936786 | 3.569971 | 3.463293 |
-| NYUv2 | 654 | 0.052433 | 0.051134 | 2.48% | 0.971704 | 0.972998 | 0.205484 | 0.203398 |
-| DIODE | 771 | 0.068672 | 0.062524 | 8.95% | 0.942291 | 0.948443 | 2.686042 | 2.526092 |
+**Protocol difference:** original DVD 1.1 was evaluated at 384 × 768 on KITTI and 480 × 640 on NYUv2/DIODE; the optimized checkpoint was evaluated at 384 × 672 on all datasets. Both use per-image ground-truth-based inverse-depth affine alignment, so these are aligned relative-depth metrics. This is a historical comparison, not a controlled same-resolution ablation; no relative improvement percentage is claimed.
 
-One shared checkpoint is evaluated across all three complete evaluation sets (2,077 images total). AbsRel, δ1 and RMSE improve on all three sets relative to this baseline. Raw results and protocol are preserved in [results/joint_step15500/summary.json](results/joint_step15500/summary.json).
+| Dataset | Images | Original DVD 1.1 AbsRel ↓ | Optimized 15,500 AbsRel ↓ | Original δ1 ↑ | Optimized δ1 ↑ | Original RMSE ↓ | Optimized RMSE ↓ |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| KITTI | 652 | 0.077025 | 0.072954 | 0.935785 | 0.936786 | 3.544355 | 3.463293 |
+| NYUv2 | 654 | 0.053499 | 0.051134 | 0.969596 | 0.972998 | 0.211124 | 0.203398 |
+| DIODE | 771 | 0.075774 | 0.062524 | 0.940043 | 0.948443 | 3.021403 | 2.526092 |
+
+All rows use the same uploaded optimized checkpoint, across 2,077 evaluation images. Raw historical original-DVD results are in [original_dvd11_summary.json](results/joint_step15500/original_dvd11_summary.json), with their [protocol](results/joint_step15500/original_dvd11_protocol.json). The optimized results are in [summary.json](results/joint_step15500/summary.json); its `decoder_finetuned` entries supply the optimized columns above, while its embedded intermediate-baseline entries are retained only as original evaluation provenance.
 
 ## Environment and data
 

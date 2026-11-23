@@ -1,0 +1,72 @@
+{
+  "frequency": 500,
+  "arms": [
+    "three",
+    "four"
+  ],
+  "datasets": {
+    "KITTI": {
+      "root": "/mnt/sfs_turbo/t00845730/data/dvd_eval_full_20261115/KITTI/KITTI",
+      "count": 652,
+      "index_sha256": "9ed72a089680d93bb54baea8230661e44afa69b1b1d045b1ab98920107bfe6dd",
+      "input_size": [
+        384,
+        768
+      ],
+      "max_depth": 80,
+      "depth_units": "meters",
+      "depth_encoding": "MoGe log16 PNG near/far attributes,0 invalid,65535 infinity",
+      "ground_truth": "real sensor ground truth, MoGe processed boundary/FOV corrections",
+      "repo": "Ruicheng/monocular-geometry-evaluation",
+      "revision": "574610d77c0cc14d911a1ff46ec529ba934c8960"
+    },
+    "NYUv2": {
+      "root": "/mnt/sfs_turbo/t00845730/data/dvd_eval_full_20261115/NYUv2/NYUv2",
+      "count": 654,
+      "index_sha256": "8e68d11f80031ba6a41552e9865e544c9ac08a8ef2417c3f3254bd43136f9959",
+      "input_size": [
+        480,
+        640
+      ],
+      "max_depth": 10,
+      "depth_units": "meters",
+      "depth_encoding": "MoGe log16 PNG near/far attributes,0 invalid,65535 infinity",
+      "ground_truth": "real sensor ground truth, MoGe processed boundary/FOV corrections",
+      "repo": "Ruicheng/monocular-geometry-evaluation",
+      "revision": "574610d77c0cc14d911a1ff46ec529ba934c8960"
+    },
+    "DIODE": {
+      "root": "/mnt/sfs_turbo/t00845730/data/dvd_eval_full_20261115/DIODE",
+      "count": 771,
+      "index_sha256": "8616f01a27f9c4328bc758a1844c6154ad630a6570becc334a5b10cae0f27996",
+      "input_size": [
+        480,
+        640
+      ],
+      "max_depth": 150,
+      "depth_units": "meters",
+      "depth_encoding": "MoGe log16 PNG near/far attributes,0 invalid,65535 infinity",
+      "ground_truth": "real sensor ground truth, MoGe processed boundary/FOV corrections",
+      "repo": "Ruicheng/monocular-geometry-evaluation",
+      "revision": "574610d77c0cc14d911a1ff46ec529ba934c8960"
+    }
+  },
+  "metrics": [
+    "AbsRel",
+    "delta1",
+    "RMSE"
+  ],
+  "alignment": "per-image least squares scale and shift in inverse depth",
+  "baselines": [
+    "publishedDVD1.1",
+    "DA3-GIANT"
+  ],
+  "report_only": true,
+  "no_test_driven_selection": true,
+  "source_hashes": {
+    "watch.py": "f2c08ec2bef62a6bc2847d66708b6fa91f93dcdd3c669fba222f35ec0b204384",
+    "evaluate.py": "23b41eeb6055f5fad22d0073823101933568a6e24585ef155f451141abc1b7ef"
+  },
+  "created_at": 1794672440.5799444,
+  "frequency_changed_at": 1794722633.2568696
+}

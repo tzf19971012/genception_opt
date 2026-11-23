@@ -1,0 +1,1559 @@
+[
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/dvd11/iBims-1/summary.json",
+    "summary": {
+      "dataset": "iBims-1",
+      "count": 100,
+      "full": true,
+      "arm": "dvd11",
+      "metrics": {
+        "absrel": 0.04900733636643102,
+        "delta1": 0.9736594843733674,
+        "rmse": 0.4341946228896812
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/dvd11/GSO/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "count": 1030,
+      "full": true,
+      "arm": "dvd11",
+      "metrics": {
+        "absrel": 0.020888869049556544,
+        "delta1": 0.9996547176377848,
+        "rmse": 0.011577353232389774
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/dvd11/KITTI/summary.json",
+    "summary": {
+      "dataset": "KITTI",
+      "count": 4,
+      "full": false,
+      "arm": "dvd11",
+      "metrics": {
+        "absrel": 0.07320672763299817,
+        "delta1": 0.9515199413346,
+        "rmse": 3.657394751987529
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/dvd11/BlendedMVS_test50_screen200/summary.json",
+    "summary": {
+      "dataset": "BlendedMVS_test50_screen200",
+      "count": 200,
+      "full": false,
+      "arm": "dvd11",
+      "metrics": {
+        "absrel": 0.07046623141868295,
+        "delta1": 0.9553947241869474,
+        "rmse": 8.02018590265034
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/dvd11/NYUv2/summary.json",
+    "summary": {
+      "dataset": "NYUv2",
+      "count": 4,
+      "full": false,
+      "arm": "dvd11",
+      "metrics": {
+        "absrel": 0.04135524987048618,
+        "delta1": 0.9840643697132864,
+        "rmse": 0.20356152425464444
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/dino2500/iBims-1/summary.json",
+    "summary": {
+      "dataset": "iBims-1",
+      "count": 100,
+      "full": true,
+      "arm": "dino2500",
+      "metrics": {
+        "absrel": 0.04839842457685478,
+        "delta1": 0.9726302041643444,
+        "rmse": 0.3867478594829932
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/dino2500/GSO/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "count": 1030,
+      "full": true,
+      "arm": "dino2500",
+      "metrics": {
+        "absrel": 0.02106092294794659,
+        "delta1": 0.9996212349921354,
+        "rmse": 0.011720772565046328
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/dino2500/KITTI/summary.json",
+    "summary": {
+      "dataset": "KITTI",
+      "count": 4,
+      "full": false,
+      "arm": "dino2500",
+      "metrics": {
+        "absrel": 0.06560997693882309,
+        "delta1": 0.9665216801135059,
+        "rmse": 3.334266987132999
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/dino2500/BlendedMVS_test50_screen200/summary.json",
+    "summary": {
+      "dataset": "BlendedMVS_test50_screen200",
+      "count": 200,
+      "full": false,
+      "arm": "dino2500",
+      "metrics": {
+        "absrel": 0.06740412849333859,
+        "delta1": 0.9564801950946006,
+        "rmse": 7.538708485927731
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/dino2500/NYUv2/summary.json",
+    "summary": {
+      "dataset": "NYUv2",
+      "count": 4,
+      "full": false,
+      "arm": "dino2500",
+      "metrics": {
+        "absrel": 0.03925515784899991,
+        "delta1": 0.985069128132376,
+        "rmse": 0.20379107017510423
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/joint2500/iBims-1/summary.json",
+    "summary": {
+      "dataset": "iBims-1",
+      "count": 100,
+      "full": true,
+      "arm": "joint2500",
+      "metrics": {
+        "absrel": 0.04764954769543421,
+        "delta1": 0.9738019315909328,
+        "rmse": 0.48743594189669515
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/joint2500/GSO/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "count": 1030,
+      "full": true,
+      "arm": "joint2500",
+      "metrics": {
+        "absrel": 0.021284022780223805,
+        "delta1": 0.9996379845670712,
+        "rmse": 0.01183046696129186
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/joint2500/KITTI/summary.json",
+    "summary": {
+      "dataset": "KITTI",
+      "count": 4,
+      "full": false,
+      "arm": "joint2500",
+      "metrics": {
+        "absrel": 0.06630825357682424,
+        "delta1": 0.9564976145376984,
+        "rmse": 3.7821674161615926
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/joint2500/BlendedMVS_test50_screen200/summary.json",
+    "summary": {
+      "dataset": "BlendedMVS_test50_screen200",
+      "count": 200,
+      "full": false,
+      "arm": "joint2500",
+      "metrics": {
+        "absrel": 0.06838052004632335,
+        "delta1": 0.9559559471741161,
+        "rmse": 7.675573177306164
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/joint2500/NYUv2/summary.json",
+    "summary": {
+      "dataset": "NYUv2",
+      "count": 4,
+      "full": false,
+      "arm": "joint2500",
+      "metrics": {
+        "absrel": 0.04055360785549943,
+        "delta1": 0.9831538357022283,
+        "rmse": 0.20454760109372
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_giant/iBims-1/summary.json",
+    "summary": {
+      "dataset": "iBims-1",
+      "arm": "da3_giant",
+      "count": 100,
+      "full": true,
+      "metrics": {
+        "absrel": 0.03495383049517059,
+        "delta1": 0.9820581528677004,
+        "rmse": 0.2991517818522668
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only",
+      "matched_manifest_sha256": "7c3a6302e79f8baf894693fac0d5c1eff72431d2285a8ed51c27c417851010a8",
+      "completed_shards": 1
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_giant/GSO/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "arm": "da3_giant",
+      "count": 1030,
+      "full": true,
+      "metrics": {
+        "absrel": 0.02905125568323368,
+        "delta1": 0.999795252941863,
+        "rmse": 0.014741662271950865
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only",
+      "matched_manifest_sha256": "2ad3f136e2f5823467d2ddd5ce16c03a662c0eb103ce56ccbab1ad53f5359def",
+      "completed_shards": 4
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_giant/BlendedMVS_test50_screen200/summary.json",
+    "summary": {
+      "dataset": "BlendedMVS_test50_screen200",
+      "arm": "da3_giant",
+      "count": 200,
+      "full": false,
+      "metrics": {
+        "absrel": 0.042762552822554555,
+        "delta1": 0.9801805871383806,
+        "rmse": 4.856153496074984
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only",
+      "matched_manifest_sha256": "22bbc47befd78c7f4b3dd9e964e6d95e48a0d6e344db7c1aa295c3678b96dd56",
+      "completed_shards": 1
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_giant/gso_preprocess_probe/summary.json",
+    "summary": {
+      "scope": "fixed100 uniformly sampled GSO images; diagnostic only, not full1030; GT used only for inverse-affine evaluation; processing variants change aspect ratio and pixel count",
+      "indices": [
+        0,
+        10,
+        20,
+        31,
+        41,
+        51,
+        62,
+        72,
+        83,
+        93,
+        103,
+        114,
+        124,
+        135,
+        145,
+        155,
+        166,
+        176,
+        187,
+        197,
+        207,
+        218,
+        228,
+        239,
+        249,
+        259,
+        270,
+        280,
+        291,
+        301,
+        311,
+        322,
+        332,
+        343,
+        353,
+        363,
+        374,
+        384,
+        394,
+        405,
+        415,
+        426,
+        436,
+        446,
+        457,
+        467,
+        478,
+        488,
+        498,
+        509,
+        519,
+        530,
+        540,
+        550,
+        561,
+        571,
+        582,
+        592,
+        602,
+        613,
+        623,
+        634,
+        644,
+        654,
+        665,
+        675,
+        686,
+        696,
+        706,
+        717,
+        727,
+        737,
+        748,
+        758,
+        769,
+        779,
+        789,
+        800,
+        810,
+        821,
+        831,
+        841,
+        852,
+        862,
+        873,
+        883,
+        893,
+        904,
+        914,
+        925,
+        935,
+        945,
+        956,
+        966,
+        977,
+        987,
+        997,
+        1008,
+        1018,
+        1029
+      ],
+      "variants": {
+        "dvd11_common384x672": {
+          "absrel": 0.021131442674559808,
+          "delta1": 0.9995086541569842,
+          "rmse": 0.011729930871242739
+        },
+        "dino2500_common384x672": {
+          "absrel": 0.020953925202943237,
+          "delta1": 0.9994243164072983,
+          "rmse": 0.011783801726643681
+        },
+        "joint2500_common384x672": {
+          "absrel": 0.021602021701519623,
+          "delta1": 0.9993889511206389,
+          "rmse": 0.012107124051980545
+        },
+        "da3_giant_common384x672": {
+          "absrel": 0.02921299842438319,
+          "delta1": 0.9998413854314794,
+          "rmse": 0.015167042884935991
+        },
+        "da3_giant_native_AR_504": {
+          "absrel": 0.013410441447015831,
+          "delta1": 0.9998687646643256,
+          "rmse": 0.007890437389675008
+        },
+        "da3_giant_native_AR_672": {
+          "absrel": 0.011810868600029762,
+          "delta1": 0.9998831644148884,
+          "rmse": 0.007132437927913753
+        }
+      }
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_giant/shards/BlendedMVS_test50_screen200/part_0/summary.json",
+    "summary": {
+      "dataset": "BlendedMVS_test50_screen200",
+      "count": 200,
+      "full": false,
+      "cohort_count": 200,
+      "shard": 0,
+      "shards": 1,
+      "arm": "da3_giant",
+      "metrics": {
+        "absrel": 0.042762552822554555,
+        "delta1": 0.9801805871383806,
+        "rmse": 4.856153496074984
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_giant/shards/GSO/part_0/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "count": 258,
+      "full": false,
+      "cohort_count": 1030,
+      "shard": 0,
+      "shards": 4,
+      "arm": "da3_giant",
+      "metrics": {
+        "absrel": 0.029353570356401737,
+        "delta1": 0.9998516739930928,
+        "rmse": 0.014772475601847565
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_giant/shards/GSO/part_1/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "count": 258,
+      "full": false,
+      "cohort_count": 1030,
+      "shard": 1,
+      "shards": 4,
+      "arm": "da3_giant",
+      "metrics": {
+        "absrel": 0.029871716615695317,
+        "delta1": 0.9997022500480961,
+        "rmse": 0.014407562730937906
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_giant/shards/GSO/part_2/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "count": 257,
+      "full": false,
+      "cohort_count": 1030,
+      "shard": 2,
+      "shards": 4,
+      "arm": "da3_giant",
+      "metrics": {
+        "absrel": 0.029077063679323566,
+        "delta1": 0.9997636108651885,
+        "rmse": 0.01525814637177386
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_giant/shards/GSO/part_3/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "count": 257,
+      "full": false,
+      "cohort_count": 1030,
+      "shard": 3,
+      "shards": 4,
+      "arm": "da3_giant",
+      "metrics": {
+        "absrel": 0.027898303304838497,
+        "delta1": 0.9998636192028745,
+        "rmse": 0.014529644485232914
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_giant/shards/iBims-1/part_0/summary.json",
+    "summary": {
+      "dataset": "iBims-1",
+      "count": 100,
+      "full": true,
+      "cohort_count": 100,
+      "shard": 0,
+      "shards": 1,
+      "arm": "da3_giant",
+      "metrics": {
+        "absrel": 0.03495383049517059,
+        "delta1": 0.9820581528677004,
+        "rmse": 0.2991517818522668
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_native504/iBims-1/summary.json",
+    "summary": {
+      "dataset": "iBims-1",
+      "arm": "da3_native504",
+      "count": 100,
+      "full": true,
+      "metrics": {
+        "absrel": 0.03616455230189242,
+        "delta1": 0.9764917937183781,
+        "rmse": 0.35955277931704527
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only",
+      "matched_manifest_sha256": "7c3a6302e79f8baf894693fac0d5c1eff72431d2285a8ed51c27c417851010a8",
+      "completed_shards": 1
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_native504/GSO/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "arm": "da3_native504",
+      "count": 1030,
+      "full": true,
+      "metrics": {
+        "absrel": 0.013692919251516717,
+        "delta1": 0.9998767514537135,
+        "rmse": 0.00787625906273414
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only",
+      "matched_manifest_sha256": "2ad3f136e2f5823467d2ddd5ce16c03a662c0eb103ce56ccbab1ad53f5359def",
+      "completed_shards": 4
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_native504/BlendedMVS_test50_screen200/summary.json",
+    "summary": {
+      "dataset": "BlendedMVS_test50_screen200",
+      "arm": "da3_native504",
+      "count": 200,
+      "full": false,
+      "metrics": {
+        "absrel": 0.038127876274563495,
+        "delta1": 0.9812470136571224,
+        "rmse": 4.492248296290723
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only",
+      "matched_manifest_sha256": "22bbc47befd78c7f4b3dd9e964e6d95e48a0d6e344db7c1aa295c3678b96dd56",
+      "completed_shards": 1
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_native504/shards/BlendedMVS_test50_screen200/part_0/summary.json",
+    "summary": {
+      "dataset": "BlendedMVS_test50_screen200",
+      "count": 200,
+      "full": false,
+      "cohort_count": 200,
+      "shard": 0,
+      "shards": 1,
+      "arm": "da3_native504",
+      "metrics": {
+        "absrel": 0.038127876274563495,
+        "delta1": 0.9812470136571224,
+        "rmse": 4.492248296290723
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_native504/shards/GSO/part_0/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "count": 258,
+      "full": false,
+      "cohort_count": 1030,
+      "shard": 0,
+      "shards": 4,
+      "arm": "da3_native504",
+      "metrics": {
+        "absrel": 0.01372434645351964,
+        "delta1": 0.999916026374275,
+        "rmse": 0.007858139630821583
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_native504/shards/GSO/part_1/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "count": 258,
+      "full": false,
+      "cohort_count": 1030,
+      "shard": 1,
+      "shards": 4,
+      "arm": "da3_native504",
+      "metrics": {
+        "absrel": 0.013717367408265256,
+        "delta1": 0.9997836439303392,
+        "rmse": 0.007534601649751585
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_native504/shards/GSO/part_2/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "count": 257,
+      "full": false,
+      "cohort_count": 1030,
+      "shard": 2,
+      "shards": 4,
+      "arm": "da3_native504",
+      "metrics": {
+        "absrel": 0.01391723468408297,
+        "delta1": 0.9999139630649202,
+        "rmse": 0.008226319853624084
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_native504/shards/GSO/part_3/summary.json",
+    "summary": {
+      "dataset": "GSO",
+      "count": 257,
+      "full": false,
+      "cohort_count": 1030,
+      "shard": 3,
+      "shards": 4,
+      "arm": "da3_native504",
+      "metrics": {
+        "absrel": 0.013412511046351723,
+        "delta1": 0.9998935819107003,
+        "rmse": 0.007887375026641632
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_native504/shards/iBims-1/part_0/summary.json",
+    "summary": {
+      "dataset": "iBims-1",
+      "count": 100,
+      "full": true,
+      "cohort_count": 100,
+      "shard": 0,
+      "shards": 1,
+      "arm": "da3_native504",
+      "metrics": {
+        "absrel": 0.03616455230189242,
+        "delta1": 0.9764917937183781,
+        "rmse": 0.35955277931704527
+      },
+      "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/geometry_summary_with_da3.json",
+    "summary": [
+      {
+        "arm": "dvd11",
+        "dataset": "NYUv2",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00218",
+          "00436",
+          "00653"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.026326240139902646,
+        "normal_angle_mean_deg": 36.92451664154333,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "dvd11",
+        "dataset": "KITTI",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00217",
+          "00434",
+          "00651"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.045519173033790446,
+        "normal_angle_mean_deg": 24.787486996391806,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "dvd11",
+        "dataset": "BlendedMVS_test50_screen200",
+        "diagnostic_samples": 12,
+        "sample_ids": [
+          "000000000000000000000008_00000115",
+          "000000000000000000000008_00000158",
+          "000000000000000000000008_00000201",
+          "000000000000000000000008_00000245",
+          "000000000000000000000018_00000000",
+          "000000000000000000000018_00000142",
+          "000000000000000000000018_00000284",
+          "000000000000000000000018_00000426",
+          "57f8d9bbe73f6760f10e916a_00000000",
+          "57f8d9bbe73f6760f10e916a_00000100",
+          "57f8d9bbe73f6760f10e916a_00000200",
+          "57f8d9bbe73f6760f10e916a_00000300"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.030113384210595662,
+        "normal_angle_mean_deg": 31.432752371619134,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "dvd11",
+        "dataset": "iBims-1",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00001",
+          "00002",
+          "00003"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.035208427900558295,
+        "normal_angle_mean_deg": 20.12153603254721,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "dvd11",
+        "dataset": "GSO",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00001",
+          "00002",
+          "00003"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.017232890785546795,
+        "normal_angle_mean_deg": 35.107630721228794,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "dino2500",
+        "dataset": "NYUv2",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00218",
+          "00436",
+          "00653"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.025418034331397946,
+        "normal_angle_mean_deg": 36.459466679532994,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "dino2500",
+        "dataset": "KITTI",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00217",
+          "00434",
+          "00651"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.04220439526331945,
+        "normal_angle_mean_deg": 25.306451231815753,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "dino2500",
+        "dataset": "BlendedMVS_test50_screen200",
+        "diagnostic_samples": 12,
+        "sample_ids": [
+          "000000000000000000000008_00000115",
+          "000000000000000000000008_00000158",
+          "000000000000000000000008_00000201",
+          "000000000000000000000008_00000245",
+          "000000000000000000000018_00000000",
+          "000000000000000000000018_00000142",
+          "000000000000000000000018_00000284",
+          "000000000000000000000018_00000426",
+          "57f8d9bbe73f6760f10e916a_00000000",
+          "57f8d9bbe73f6760f10e916a_00000100",
+          "57f8d9bbe73f6760f10e916a_00000200",
+          "57f8d9bbe73f6760f10e916a_00000300"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.03070657133323189,
+        "normal_angle_mean_deg": 29.483311016004496,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "dino2500",
+        "dataset": "iBims-1",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00001",
+          "00002",
+          "00003"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.04154414899031637,
+        "normal_angle_mean_deg": 22.250354737666466,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "dino2500",
+        "dataset": "GSO",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00001",
+          "00002",
+          "00003"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.015001113216932802,
+        "normal_angle_mean_deg": NaN,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "joint2500",
+        "dataset": "NYUv2",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00218",
+          "00436",
+          "00653"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.026272089975564294,
+        "normal_angle_mean_deg": 35.05810492874207,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "joint2500",
+        "dataset": "KITTI",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00217",
+          "00434",
+          "00651"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.04372482415080414,
+        "normal_angle_mean_deg": 23.587122641164513,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "joint2500",
+        "dataset": "BlendedMVS_test50_screen200",
+        "diagnostic_samples": 12,
+        "sample_ids": [
+          "000000000000000000000008_00000115",
+          "000000000000000000000008_00000158",
+          "000000000000000000000008_00000201",
+          "000000000000000000000008_00000245",
+          "000000000000000000000018_00000000",
+          "000000000000000000000018_00000142",
+          "000000000000000000000018_00000284",
+          "000000000000000000000018_00000426",
+          "57f8d9bbe73f6760f10e916a_00000000",
+          "57f8d9bbe73f6760f10e916a_00000100",
+          "57f8d9bbe73f6760f10e916a_00000200",
+          "57f8d9bbe73f6760f10e916a_00000300"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.03176669978065619,
+        "normal_angle_mean_deg": 26.462937788991336,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "joint2500",
+        "dataset": "iBims-1",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00001",
+          "00002",
+          "00003"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.03403209807959172,
+        "normal_angle_mean_deg": 17.74134895557006,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "joint2500",
+        "dataset": "GSO",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00001",
+          "00002",
+          "00003"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.015472895125114133,
+        "normal_angle_mean_deg": NaN,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "da3_giant",
+        "dataset": "BlendedMVS_test50_screen200",
+        "diagnostic_samples": 12,
+        "sample_ids": [
+          "000000000000000000000008_00000115",
+          "000000000000000000000008_00000158",
+          "000000000000000000000008_00000201",
+          "000000000000000000000008_00000245",
+          "000000000000000000000018_00000000",
+          "000000000000000000000018_00000142",
+          "000000000000000000000018_00000284",
+          "000000000000000000000018_00000426",
+          "57f8d9bbe73f6760f10e916a_00000000",
+          "57f8d9bbe73f6760f10e916a_00000100",
+          "57f8d9bbe73f6760f10e916a_00000200",
+          "57f8d9bbe73f6760f10e916a_00000300"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.020750872299853316,
+        "normal_angle_mean_deg": 24.819326233876897,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "da3_giant",
+        "dataset": "iBims-1",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00001",
+          "00002",
+          "00003"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.028484211675719184,
+        "normal_angle_mean_deg": 14.368244698096362,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "da3_giant",
+        "dataset": "GSO",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00001",
+          "00002",
+          "00003"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.028309873409366863,
+        "normal_angle_mean_deg": NaN,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "da3_native504",
+        "dataset": "BlendedMVS_test50_screen200",
+        "diagnostic_samples": 12,
+        "sample_ids": [
+          "000000000000000000000008_00000115",
+          "000000000000000000000008_00000158",
+          "000000000000000000000008_00000201",
+          "000000000000000000000008_00000245",
+          "000000000000000000000018_00000000",
+          "000000000000000000000018_00000142",
+          "000000000000000000000018_00000284",
+          "000000000000000000000018_00000426",
+          "57f8d9bbe73f6760f10e916a_00000000",
+          "57f8d9bbe73f6760f10e916a_00000100",
+          "57f8d9bbe73f6760f10e916a_00000200",
+          "57f8d9bbe73f6760f10e916a_00000300"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.019390260169381137,
+        "normal_angle_mean_deg": 24.896064932072637,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "da3_native504",
+        "dataset": "iBims-1",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00001",
+          "00002",
+          "00003"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.028241395898563684,
+        "normal_angle_mean_deg": 14.692525877178582,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      },
+      {
+        "arm": "da3_native504",
+        "dataset": "GSO",
+        "diagnostic_samples": 4,
+        "sample_ids": [
+          "00000",
+          "00001",
+          "00002",
+          "00003"
+        ],
+        "aligned_symmetric_nn_median_depth_units": 0.010912242714693309,
+        "normal_angle_mean_deg": NaN,
+        "protocol": "GT inverse-affine diagnostic; normals from centered image XYZ differences; symmetric nearest-neighbor sampled4px; scene medianGT depth normalization; no claim of metric-scale inference"
+      }
+    ]
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/report_with_da3.json",
+    "summary": {
+      "rows": [
+        {
+          "dataset": "BlendedMVS_test50_screen200",
+          "count": 200,
+          "full": false,
+          "arm": "dvd11",
+          "metrics": {
+            "absrel": 0.07046623141868295,
+            "delta1": 0.9553947241869474,
+            "rmse": 8.02018590265034
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+        },
+        {
+          "dataset": "BlendedMVS_test50_screen200",
+          "count": 200,
+          "full": false,
+          "arm": "dino2500",
+          "metrics": {
+            "absrel": 0.06740412849333859,
+            "delta1": 0.9564801950946006,
+            "rmse": 7.538708485927731
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+        },
+        {
+          "dataset": "BlendedMVS_test50_screen200",
+          "count": 200,
+          "full": false,
+          "arm": "joint2500",
+          "metrics": {
+            "absrel": 0.06838052004632335,
+            "delta1": 0.9559559471741161,
+            "rmse": 7.675573177306164
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+        },
+        {
+          "dataset": "BlendedMVS_test50_screen200",
+          "arm": "da3_giant",
+          "count": 200,
+          "full": false,
+          "metrics": {
+            "absrel": 0.042762552822554555,
+            "delta1": 0.9801805871383806,
+            "rmse": 4.856153496074984
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only",
+          "matched_manifest_sha256": "22bbc47befd78c7f4b3dd9e964e6d95e48a0d6e344db7c1aa295c3678b96dd56",
+          "completed_shards": 1
+        },
+        {
+          "dataset": "BlendedMVS_test50_screen200",
+          "arm": "da3_native504",
+          "count": 200,
+          "full": false,
+          "metrics": {
+            "absrel": 0.038127876274563495,
+            "delta1": 0.9812470136571224,
+            "rmse": 4.492248296290723
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only",
+          "matched_manifest_sha256": "22bbc47befd78c7f4b3dd9e964e6d95e48a0d6e344db7c1aa295c3678b96dd56",
+          "completed_shards": 1
+        },
+        {
+          "dataset": "iBims-1",
+          "count": 100,
+          "full": true,
+          "arm": "dvd11",
+          "metrics": {
+            "absrel": 0.04900733636643102,
+            "delta1": 0.9736594843733674,
+            "rmse": 0.4341946228896812
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+        },
+        {
+          "dataset": "iBims-1",
+          "count": 100,
+          "full": true,
+          "arm": "dino2500",
+          "metrics": {
+            "absrel": 0.04839842457685478,
+            "delta1": 0.9726302041643444,
+            "rmse": 0.3867478594829932
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+        },
+        {
+          "dataset": "iBims-1",
+          "count": 100,
+          "full": true,
+          "arm": "joint2500",
+          "metrics": {
+            "absrel": 0.04764954769543421,
+            "delta1": 0.9738019315909328,
+            "rmse": 0.48743594189669515
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+        },
+        {
+          "dataset": "iBims-1",
+          "arm": "da3_giant",
+          "count": 100,
+          "full": true,
+          "metrics": {
+            "absrel": 0.03495383049517059,
+            "delta1": 0.9820581528677004,
+            "rmse": 0.2991517818522668
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only",
+          "matched_manifest_sha256": "7c3a6302e79f8baf894693fac0d5c1eff72431d2285a8ed51c27c417851010a8",
+          "completed_shards": 1
+        },
+        {
+          "dataset": "iBims-1",
+          "arm": "da3_native504",
+          "count": 100,
+          "full": true,
+          "metrics": {
+            "absrel": 0.03616455230189242,
+            "delta1": 0.9764917937183781,
+            "rmse": 0.35955277931704527
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only",
+          "matched_manifest_sha256": "7c3a6302e79f8baf894693fac0d5c1eff72431d2285a8ed51c27c417851010a8",
+          "completed_shards": 1
+        },
+        {
+          "dataset": "GSO",
+          "count": 1030,
+          "full": true,
+          "arm": "dvd11",
+          "metrics": {
+            "absrel": 0.020888869049556544,
+            "delta1": 0.9996547176377848,
+            "rmse": 0.011577353232389774
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+        },
+        {
+          "dataset": "GSO",
+          "count": 1030,
+          "full": true,
+          "arm": "dino2500",
+          "metrics": {
+            "absrel": 0.02106092294794659,
+            "delta1": 0.9996212349921354,
+            "rmse": 0.011720772565046328
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+        },
+        {
+          "dataset": "GSO",
+          "count": 1030,
+          "full": true,
+          "arm": "joint2500",
+          "metrics": {
+            "absrel": 0.021284022780223805,
+            "delta1": 0.9996379845670712,
+            "rmse": 0.01183046696129186
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only"
+        },
+        {
+          "dataset": "GSO",
+          "arm": "da3_giant",
+          "count": 1030,
+          "full": true,
+          "metrics": {
+            "absrel": 0.02905125568323368,
+            "delta1": 0.999795252941863,
+            "rmse": 0.014741662271950865
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only",
+          "matched_manifest_sha256": "2ad3f136e2f5823467d2ddd5ce16c03a662c0eb103ce56ccbab1ad53f5359def",
+          "completed_shards": 4
+        },
+        {
+          "dataset": "GSO",
+          "arm": "da3_native504",
+          "count": 1030,
+          "full": true,
+          "metrics": {
+            "absrel": 0.013692919251516717,
+            "delta1": 0.9998767514537135,
+            "rmse": 0.00787625906273414
+          },
+          "alignment": "per-image least-squares inverse-depth affine, GT-assisted diagnostic only",
+          "matched_manifest_sha256": "2ad3f136e2f5823467d2ddd5ce16c03a662c0eb103ce56ccbab1ad53f5359def",
+          "completed_shards": 4
+        }
+      ],
+      "notes": [
+        "Original common4-arm protocol uses single RGB resized384x672. DA3-native504 is a separate preprocessing baseline using original RGB and official aspect-preserving process_res504; identical sample IDs,GTmask and alignment. DA3 additionally roundsuint8 and pads8bottompixels to392x672 for14-pixel patches, then crops back before nativeGT resizing. No GT cameras are input to DA3.",
+        "The same frozen manifests, GTvalid masks and per-image inverse-affine alignment are used. No DA3 confidence threshold is applied. Extra logPNG GT validity0.001..1000; predictions clipped1e-6..1000. BlendedMVS predictions use maxvalidGT per-image clip, identically across models.",
+        "iBims100/GSO1030 full processed splits. BlendedMVS200 fixed4views x50testscenes screen, not full13186views.",
+        "GSO preprocessing probe uses a separately fixed100-image uniform subset. Native_AR504/672 and common384x672 differ in aspect ratio, processing resolution and interpolation. These variants diagnose preprocessing sensitivity, not an isolated causal ablation.",
+        "Single-image normal angles use abs dot, ignoring orientation. Nearest-neighbor distances are normalized by scene medianGT depth; custom diagnostics, not official benchmark geometry scores.",
+        "Multiview fusion uses independently predicted single images and knownGT cameras after prediction. One GT inverse-affine calibration is shared across4views; original clip/mask rules retained. GT-aligned clouds do not establish metric-scale inference.",
+        "DA3 model checkpoint localDA3-GIANT; upstream pretraining overlap for DA3 andDVD is uncertified. These are controlled comparisons, not claims of reproducing either paper protocol."
+      ],
+      "gso_preprocess_probe": {
+        "scope": "fixed100 uniformly sampled GSO images; diagnostic only, not full1030; GT used only for inverse-affine evaluation; processing variants change aspect ratio and pixel count",
+        "indices": [
+          0,
+          10,
+          20,
+          31,
+          41,
+          51,
+          62,
+          72,
+          83,
+          93,
+          103,
+          114,
+          124,
+          135,
+          145,
+          155,
+          166,
+          176,
+          187,
+          197,
+          207,
+          218,
+          228,
+          239,
+          249,
+          259,
+          270,
+          280,
+          291,
+          301,
+          311,
+          322,
+          332,
+          343,
+          353,
+          363,
+          374,
+          384,
+          394,
+          405,
+          415,
+          426,
+          436,
+          446,
+          457,
+          467,
+          478,
+          488,
+          498,
+          509,
+          519,
+          530,
+          540,
+          550,
+          561,
+          571,
+          582,
+          592,
+          602,
+          613,
+          623,
+          634,
+          644,
+          654,
+          665,
+          675,
+          686,
+          696,
+          706,
+          717,
+          727,
+          737,
+          748,
+          758,
+          769,
+          779,
+          789,
+          800,
+          810,
+          821,
+          831,
+          841,
+          852,
+          862,
+          873,
+          883,
+          893,
+          904,
+          914,
+          925,
+          935,
+          945,
+          956,
+          966,
+          977,
+          987,
+          997,
+          1008,
+          1018,
+          1029
+        ],
+        "variants": {
+          "dvd11_common384x672": {
+            "absrel": 0.021131442674559808,
+            "delta1": 0.9995086541569842,
+            "rmse": 0.011729930871242739
+          },
+          "dino2500_common384x672": {
+            "absrel": 0.020953925202943237,
+            "delta1": 0.9994243164072983,
+            "rmse": 0.011783801726643681
+          },
+          "joint2500_common384x672": {
+            "absrel": 0.021602021701519623,
+            "delta1": 0.9993889511206389,
+            "rmse": 0.012107124051980545
+          },
+          "da3_giant_common384x672": {
+            "absrel": 0.02921299842438319,
+            "delta1": 0.9998413854314794,
+            "rmse": 0.015167042884935991
+          },
+          "da3_giant_native_AR_504": {
+            "absrel": 0.013410441447015831,
+            "delta1": 0.9998687646643256,
+            "rmse": 0.007890437389675008
+          },
+          "da3_giant_native_AR_672": {
+            "absrel": 0.011810868600029762,
+            "delta1": 0.9998831644148884,
+            "rmse": 0.007132437927913753
+          }
+        }
+      }
+    }
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/multiview_geometry_summary_da3.json",
+    "summary": [
+      {
+        "arm": "da3_giant",
+        "scene": "000000000000000000000008",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 0,
+          "gt_reprojection_median_relative_error": null,
+          "camera_check_pass": false
+        }
+      },
+      {
+        "arm": "da3_giant",
+        "scene": "000000000000000000000018",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 1606,
+          "gt_reprojection_median_relative_error": 0.0005520299858523961,
+          "camera_check_pass": true
+        },
+        "shared_calibrated_symmetric_nn_median_depth_units": 0.06847413024899911
+      },
+      {
+        "arm": "da3_giant",
+        "scene": "57f8d9bbe73f6760f10e916a",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 21122,
+          "gt_reprojection_median_relative_error": 0.0003076053638530832,
+          "camera_check_pass": true
+        },
+        "shared_calibrated_symmetric_nn_median_depth_units": 0.15856773149169695
+      }
+    ]
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/multiview_geometry_summary.json",
+    "summary": [
+      {
+        "arm": "dvd11",
+        "scene": "000000000000000000000008",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 0,
+          "gt_reprojection_median_relative_error": null,
+          "camera_check_pass": false
+        }
+      },
+      {
+        "arm": "dvd11",
+        "scene": "000000000000000000000018",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 1606,
+          "gt_reprojection_median_relative_error": 0.0005520299858523961,
+          "camera_check_pass": true
+        },
+        "shared_calibrated_symmetric_nn_median_depth_units": 0.1124208691441563
+      },
+      {
+        "arm": "dvd11",
+        "scene": "57f8d9bbe73f6760f10e916a",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 21122,
+          "gt_reprojection_median_relative_error": 0.0003076053638530832,
+          "camera_check_pass": true
+        },
+        "shared_calibrated_symmetric_nn_median_depth_units": 0.16398259555433575
+      },
+      {
+        "arm": "dino2500",
+        "scene": "000000000000000000000008",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 0,
+          "gt_reprojection_median_relative_error": null,
+          "camera_check_pass": false
+        }
+      },
+      {
+        "arm": "dino2500",
+        "scene": "000000000000000000000018",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 1606,
+          "gt_reprojection_median_relative_error": 0.0005520299858523961,
+          "camera_check_pass": true
+        },
+        "shared_calibrated_symmetric_nn_median_depth_units": 0.11696677697510138
+      },
+      {
+        "arm": "dino2500",
+        "scene": "57f8d9bbe73f6760f10e916a",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 21122,
+          "gt_reprojection_median_relative_error": 0.0003076053638530832,
+          "camera_check_pass": true
+        },
+        "shared_calibrated_symmetric_nn_median_depth_units": 0.15968887744380197
+      },
+      {
+        "arm": "joint2500",
+        "scene": "000000000000000000000008",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 0,
+          "gt_reprojection_median_relative_error": null,
+          "camera_check_pass": false
+        }
+      },
+      {
+        "arm": "joint2500",
+        "scene": "000000000000000000000018",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 1606,
+          "gt_reprojection_median_relative_error": 0.0005520299858523961,
+          "camera_check_pass": true
+        },
+        "shared_calibrated_symmetric_nn_median_depth_units": 0.11624364474608787
+      },
+      {
+        "arm": "joint2500",
+        "scene": "57f8d9bbe73f6760f10e916a",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 21122,
+          "gt_reprojection_median_relative_error": 0.0003076053638530832,
+          "camera_check_pass": true
+        },
+        "shared_calibrated_symmetric_nn_median_depth_units": 0.18088759621287592
+      }
+    ]
+  },
+  {
+    "source_path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/multiview_geometry_summary_da3_native504.json",
+    "summary": [
+      {
+        "arm": "da3_native504",
+        "scene": "000000000000000000000008",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 0,
+          "gt_reprojection_median_relative_error": null,
+          "camera_check_pass": false
+        }
+      },
+      {
+        "arm": "da3_native504",
+        "scene": "000000000000000000000018",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 1606,
+          "gt_reprojection_median_relative_error": 0.0005520299858523961,
+          "camera_check_pass": true
+        },
+        "shared_calibrated_symmetric_nn_median_depth_units": 0.06553873954795231
+      },
+      {
+        "arm": "da3_native504",
+        "scene": "57f8d9bbe73f6760f10e916a",
+        "views": 4,
+        "calibration": "one inverse-affine fit shared by all4 views, usingGT; no per-frame scale adjustment",
+        "camera_audit": {
+          "gt_reprojection_samples": 21122,
+          "gt_reprojection_median_relative_error": 0.0003076053638530832,
+          "camera_check_pass": true
+        },
+        "shared_calibrated_symmetric_nn_median_depth_units": 0.16915572084512037
+      }
+    ]
+  }
+]

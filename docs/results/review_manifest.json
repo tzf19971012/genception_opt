@@ -1,0 +1,1047 @@
+{
+  "observed_at": "2026-11-23 11:42 Asia/Shanghai",
+  "scope": "DVD-related code directories only; no UAVFlow or GAE",
+  "code_directories": 53,
+  "collected_summary_files": 1117,
+  "normalized_metric_rows": 1851,
+  "complete_checkpoint_aggregate_files": 229,
+  "counts": {
+    "KITTI": 652,
+    "NYUv2": 654,
+    "DIODE": 771
+  },
+  "notes": [
+    "Legacy all-only dataset aggregates infer full/count from benchmark convention and are explicitly flagged.",
+    "State files are not live process/platform verification.",
+    "CSV rows preserve historical diagnostic alignment arms; do not mix log-affine with inverse-affine."
+  ],
+  "latest_complete_joint_step": 14500,
+  "source_roots": [
+    "/mnt/sfs_turbo/DVD/experiments"
+  ],
+  "files": {
+    "geometry_evidence.json": "463e0737f2ceab1c0d2b5ce39d2047b895f42d29714aec0bde52216dc160b0d3",
+    "depth_metrics.csv": "a5a2d7c14ae0236d824d95d7b489021c1f056641b75f7a7087c6aa1c82bebcfd",
+    "checkpoint_summaries.json": "1de0e979acc1e0a5b4c92591c7cc0f1e10a5dcb2a9f329b486d39f630f816c9d",
+    "depth_metrics.json": "5ee3f61111ffc000d38f7ff8edf0640b4316bcb977d4b92356c88fa5802fe8f1"
+  },
+  "status_snapshots": [
+    {
+      "experiment": "dino_fivedata_212_card7_20261116",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_fivedata_212_card7_20261116/training/status.json",
+          "mtime": 1794830310.993449,
+          "data": {
+            "status": "paused",
+            "step": 631
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_fivedata_212_card7_20261116/training/status.json",
+          "mtime": 1794830310.993449,
+          "data": {
+            "status": "paused",
+            "step": 631
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dino_fivedata_cloud8_resume631_20261116",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_fivedata_cloud8_resume631_20261116/training/status.json",
+          "mtime": 1794861265.942564,
+          "data": {
+            "status": "complete",
+            "step": 2000
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_fivedata_cloud8_resume631_20261116/training/status.json",
+          "mtime": 1794861265.942564,
+          "data": {
+            "status": "complete",
+            "step": 2000
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dino_fivedata_fresh_20261116",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_fivedata_fresh_20261116/speed_probe/status.json",
+          "mtime": 1794790336.612093,
+          "data": {
+            "status": "complete",
+            "step": 15
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dino_fourdata_cloud8_20261114",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_fourdata_cloud8_20261114/training/status.json",
+          "mtime": 1794760473.0682943,
+          "data": {
+            "status": "paused",
+            "step": 2406
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_fourdata_cloud8_20261114/training/status.json",
+          "mtime": 1794760473.0682943,
+          "data": {
+            "status": "paused",
+            "step": 2406
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dino_fourdata_pixel_from2500_20261116",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_fourdata_pixel_from2500_20261116/probe/status.json",
+          "mtime": 1794831568.6321766,
+          "data": {
+            "status": "complete",
+            "step": 2504
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_fourdata_pixel_from2500_20261116/training/status.json",
+          "mtime": 1794893542.2567458,
+          "data": {
+            "status": "complete",
+            "step": 4500
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_fourdata_pixel_from2500_20261116/training/status.json",
+          "mtime": 1794893542.2567458,
+          "data": {
+            "status": "complete",
+            "step": 4500
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dino_fourdata_to2500_20261116",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_fourdata_to2500_20261116/training/status.json",
+          "mtime": 1794807365.4015722,
+          "data": {
+            "status": "complete",
+            "step": 2500
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_fourdata_to2500_20261116/training/status.json",
+          "mtime": 1794807365.4015722,
+          "data": {
+            "status": "complete",
+            "step": 2500
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dino_pixel_decoder_20261116",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_pixel_decoder_20261116/stop_after3834/status.json",
+          "mtime": 1794800354.7238529,
+          "data": {
+            "status": "not_stopped_gain_threshold_exceeded",
+            "time": 1794800354.701663
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_pixel_decoder_20261116/probe/status.json",
+          "mtime": 1794761473.4793448,
+          "data": {
+            "status": "complete",
+            "step": 2837
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_pixel_decoder_20261116/training/status.json",
+          "mtime": 1794800587.324026,
+          "data": {
+            "status": "paused",
+            "step": 3956
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_pixel_decoder_20261116/probe_r2/status.json",
+          "mtime": 1794768922.469724,
+          "data": {
+            "status": "complete",
+            "step": 2860
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_pixel_decoder_20261116/training/status.json",
+          "mtime": 1794800587.324026,
+          "data": {
+            "status": "paused",
+            "step": 3956
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dino_re10k_expansion_20261114",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_re10k_expansion_20261114/monitoring/status.json",
+          "mtime": 1794672429.873568,
+          "data": {
+            "status": "watching"
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_re10k_expansion_20261114/formal_vkitti_dino_2npu_bs4/status.json",
+          "mtime": 1794672693.0812845,
+          "data": {
+            "status": "paused",
+            "step": 1437
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dino_three_plus_bmvs_20261117",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_three_plus_bmvs_20261117/training/status.json",
+          "mtime": 1794876044.8043728,
+          "data": {
+            "status": "paused",
+            "step": 3
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_three_plus_bmvs_20261117/training/status.json",
+          "mtime": 1794876044.8043728,
+          "data": {
+            "status": "paused",
+            "step": 3
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dino_three_plus_bmvs_cloud8_20261117",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_three_plus_bmvs_cloud8_20261117/training/status.json",
+          "mtime": 1794928635.0220892,
+          "data": {
+            "status": "complete",
+            "step": 2500
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_three_plus_bmvs_cloud8_20261117/training/status.json",
+          "mtime": 1794928635.0220892,
+          "data": {
+            "status": "complete",
+            "step": 2500
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dino_threedata_cloud4_20261114",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_threedata_cloud4_20261114/training/status.json",
+          "mtime": 1794760468.5659978,
+          "data": {
+            "status": "paused",
+            "step": 2834
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_threedata_cloud4_20261114/training/status.json",
+          "mtime": 1794760468.5659978,
+          "data": {
+            "status": "paused",
+            "step": 2834
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dino_v11_resume_20261113",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_v11_resume_20261113/original_dvd_same8/status.json",
+          "mtime": 1794620191.8866932,
+          "data": {
+            "time": 1794620191.8760114
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_v11_resume_20261113/monitoring/status.json",
+          "mtime": 1794672428.6582494,
+          "data": {
+            "status": "watching"
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_v11_resume_20261113/formal_vkitti_baseline/status.json",
+          "mtime": 1794586403.2968843,
+          "data": {
+            "status": "paused",
+            "step": 3
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_v11_resume_20261113/formal_vkitti_dino_2npu_bs4/status.json",
+          "mtime": 1794672687.9184241,
+          "data": {
+            "status": "paused",
+            "step": 1750
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dino_v11_resume_20261113/formal_vkitti_dino/status.json",
+          "mtime": 1794586563.5326533,
+          "data": {
+            "status": "paused",
+            "step": 72
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd-decoder-ablation-20261115",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd-decoder-ablation-20261115/smoke/status.json",
+          "mtime": 1794726035.3073547,
+          "data": {
+            "status": "training",
+            "step": 2
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd-decoder-ablation-20261115/training/status.json",
+          "mtime": 1794730367.7112594,
+          "data": {
+            "status": "training",
+            "step": 2000
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd-decoder-ablation-20261115/training/status.json",
+          "mtime": 1794730367.7112594,
+          "data": {
+            "status": "training",
+            "step": 2000
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd11_baseline_three_20261116",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd11_baseline_three_20261116/training/status.json",
+          "mtime": 1794898718.4499936,
+          "data": {
+            "status": "paused",
+            "step": 1684
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd11_baseline_three_20261116/training/status.json",
+          "mtime": 1794898718.4499936,
+          "data": {
+            "status": "paused",
+            "step": 1684
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd13b_dino_fm_sixdata_20261120",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd13b_dino_fm_sixdata_20261120/training/status.json",
+          "mtime": 1795338886.8894749,
+          "data": {
+            "status": "training",
+            "step": 3500
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd13b_dino_fm_sixdata_20261120/training/status.json",
+          "mtime": 1795338886.8894749,
+          "data": {
+            "status": "training",
+            "step": 3500
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd13b_inverse_dino_sixdata_fresh_20261118",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd13b_inverse_dino_sixdata_fresh_20261118/training/status.json",
+          "mtime": 1794996400.0926542,
+          "data": {
+            "status": "failed",
+            "error": "Traceback (most recent call last):\n  File \"/mnt/sfs_turbo/DVD/experiments/dvd13b_inverse_dino_sixdata_fresh_20261118/train.py\", line 176, in <module>\n    print(json.dumps(row),flush=True)\nBrokenPipeError: [Errno 32] Broken pipe\n"
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd13b_inverse_dino_sixdata_fresh_20261118/training/status.json",
+          "mtime": 1794996400.0926542,
+          "data": {
+            "status": "failed",
+            "error": "Traceback (most recent call last):\n  File \"/mnt/sfs_turbo/DVD/experiments/dvd13b_inverse_dino_sixdata_fresh_20261118/train.py\", line 176, in <module>\n    print(json.dumps(row),flush=True)\nBrokenPipeError: [Errno 32] Broken pipe\n"
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd13b_log_dino_sixdata_20261118",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd13b_log_dino_sixdata_20261118/preflight_lr/status.json",
+          "mtime": 1794963020.6948335,
+          "data": {
+            "status": "complete",
+            "step": 6
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd13b_log_dino_sixdata_20261118/preflight/status.json",
+          "mtime": 1794962719.0287905,
+          "data": {
+            "status": "complete",
+            "step": 6
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd13b_log_dino_sixdata_20261118/training/status.json",
+          "mtime": 1794972738.2590725,
+          "data": {
+            "status": "training",
+            "step": 876
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd13b_log_dino_sixdata_20261118/training/status.json",
+          "mtime": 1794972738.2590725,
+          "data": {
+            "status": "training",
+            "step": 876
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd14b_dino_8npu_from3230_20261118",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd14b_dino_8npu_from3230_20261118/dino/status.json",
+          "mtime": 1795108178.3837478,
+          "data": {
+            "time": 1795108178.3397746,
+            "status": "safely_paused",
+            "step": 5901
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd14b_dino_8npu_from3230_20261118/resume5901_to10000_20261120/status.json",
+          "mtime": 1795308390.093204,
+          "data": {
+            "time": 1795308389.7402873,
+            "status": "safely_paused",
+            "step": 8378
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd14b_dino_8npu_from3230_20261118/local4_from5901/status.json",
+          "mtime": 1795170947.31867,
+          "data": {
+            "time": 1795170947.2912173,
+            "status": "safely_paused",
+            "step": 6000
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd14b_dino_8npu_from3230_20261118/resume8378_to10000_20261123/status.json",
+          "mtime": 1795404818.2285619,
+          "data": {
+            "time": 1795404818.1842399,
+            "status": "training",
+            "step": 8510
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd14b_dino_from1500_lr3e5_20261117",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd14b_dino_from1500_lr3e5_20261117/dino/status.json",
+          "mtime": 1794961353.797252,
+          "data": {
+            "time": 1794961353.7168772,
+            "status": "safely_paused",
+            "step": 3230
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd14b_dino_from6000_16npu_20261120",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd14b_dino_from6000_16npu_20261120/dino/status.json",
+          "mtime": 1795177891.8914566,
+          "data": {
+            "time": 1795177891.8676567,
+            "status": "failed",
+            "error": "Traceback (most recent call last):\n  File \"/mnt/sfs_turbo/DVD/experiments/dvd14b_dino_from6000_16npu_20261120/train.py\", line 60, in <module>\n    own=(OUT/'last.pt').exists()\n  File \"/mnt/sfs_turbo/t00845730/zhangyiheng/envs/uav_mot_npu/lib/python3.10/pathlib.py\", line 1290, in exists\n    self.stat()\n  File \"/mnt/sfs_turbo/t00845730/zhangyiheng/envs/uav_mot_npu/lib/python3.10/pathlib.py\", line 1097, in stat\n    return self._accessor.stat(self, follow_symlinks=follow_symlinks)\nPermissionError: [Errno 13] Permission denied: '/mnt/sfs_turbo/DVD/experiments/dvd14b_dino_from6000_16npu_20261120/dino/last.pt'\n"
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd14b_i2v_16each_20261116",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd14b_i2v_16each_20261116/baseline/status.json",
+          "mtime": 1794850465.758138,
+          "data": {
+            "time": 1794850465.673492,
+            "status": "safely_paused",
+            "step": 1522
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd14b_i2v_16each_20261116/dino/status.json",
+          "mtime": 1794850521.8714705,
+          "data": {
+            "time": 1794850521.792243,
+            "status": "safely_paused",
+            "step": 1522
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd14b_i2v_pair_20261116",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd14b_i2v_pair_20261116/baseline/status.json",
+          "mtime": 1794800857.251442,
+          "data": {
+            "time": 1794800857.2135494,
+            "status": "safely_paused",
+            "step": 539
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd14b_i2v_pair_20261116/dino/status.json",
+          "mtime": 1794800880.0476472,
+          "data": {
+            "time": 1794800880.001489,
+            "status": "safely_paused",
+            "step": 539
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd14b_i2v_pair_20261116/probe/status.json",
+          "mtime": 1794758842.686914,
+          "data": {
+            "time": 1794758842.6615682,
+            "status": "complete",
+            "step": 3
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_joint_decoder_dit_lr1e6_six_cloud4_20261121",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_joint_decoder_dit_lr1e6_six_cloud4_20261121/failed_training_1795217257/status.json",
+          "mtime": 1795197264.2938468,
+          "data": {
+            "status": "failed",
+            "optimizer_step": 0,
+            "error": "PermissionError(13, 'Permission denied')"
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_joint_decoder_dit_lr1e6_six_cloud4_20261121/training/status.json",
+          "mtime": 1795342222.9683971,
+          "data": {
+            "status": "evaluating",
+            "optimizer_step": 12000
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_joint_decoder_dit_lr1e6_six_cloud4_20261121/training/status.json",
+          "mtime": 1795342222.9683971,
+          "data": {
+            "status": "evaluating",
+            "optimizer_step": 12000
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_joint_decoder_dit_lr1e6_six_cloud8_20261120",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_joint_decoder_dit_lr1e6_six_cloud8_20261120/training/status.json",
+          "mtime": 1795196835.095582,
+          "data": {
+            "status": "evaluating",
+            "optimizer_step": 2500
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_joint_decoder_dit_lr1e6_six_cloud8_20261120/training/status.json",
+          "mtime": 1795196835.095582,
+          "data": {
+            "status": "evaluating",
+            "optimizer_step": 2500
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_joint_resume12000_cloud4_20261123",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_joint_resume12000_cloud4_20261123/failed_loading_1795366287/status.json",
+          "mtime": 1795366145.9185524,
+          "data": {
+            "status": "loading",
+            "optimizer_step": 0
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_joint_resume12000_cloud4_20261123/training/status.json",
+          "mtime": 1795404869.3318458,
+          "data": {
+            "status": "training",
+            "optimizer_step": 14961
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_joint_resume12000_cloud4_20261123/training/status.json",
+          "mtime": 1795404869.3318458,
+          "data": {
+            "status": "training",
+            "optimizer_step": 14961
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_lowres_quarter_six_cloud8_20261120",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_lowres_quarter_six_cloud8_20261120/training/status.json",
+          "mtime": 1795104430.8991296,
+          "data": {
+            "status": "failed",
+            "optimizer_step": 0,
+            "error": "PermissionError(13, 'Permission denied')"
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_lowres_quarter_six_cloud8_20261120/training/status.json",
+          "mtime": 1795104430.8991296,
+          "data": {
+            "status": "failed",
+            "optimizer_step": 0,
+            "error": "PermissionError(13, 'Permission denied')"
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_pid_decoder_20261117",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_decoder_20261117/local_batch8_ddp_probe/status.json",
+          "mtime": 1794916767.1633456,
+          "data": {
+            "status": "probe_complete",
+            "optimizer_step": 1
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_pid_fullprior_sr4_downloss_six_cloud8_20261120",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_fullprior_sr4_downloss_six_cloud8_20261120/training/status.json",
+          "mtime": 1795192479.2097933,
+          "data": {
+            "status": "training",
+            "optimizer_step": 7027
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_fullprior_sr4_downloss_six_cloud8_20261120/training/status.json",
+          "mtime": 1795192479.2097933,
+          "data": {
+            "status": "training",
+            "optimizer_step": 7027
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_pid_halfprior_native_20261118",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_halfprior_native_20261118/preflight/status.json",
+          "mtime": 1794960683.650747,
+          "data": {
+            "status": "probe_complete",
+            "optimizer_step": 4
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_halfprior_native_20261118/training/status.json",
+          "mtime": 1794984530.0405104,
+          "data": {
+            "status": "paused",
+            "optimizer_step": 2338
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_halfprior_native_20261118/training/status.json",
+          "mtime": 1794984530.0405104,
+          "data": {
+            "status": "paused",
+            "optimizer_step": 2338
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_pid_p16_sr4_quarter_six_cloud16_20261119",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_p16_sr4_quarter_six_cloud16_20261119/training/status.json",
+          "mtime": 1795166414.5674717,
+          "data": {
+            "status": "complete",
+            "optimizer_step": 30000
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_p16_sr4_quarter_six_cloud16_20261119/training/status.json",
+          "mtime": 1795166414.5674717,
+          "data": {
+            "status": "complete",
+            "optimizer_step": 30000
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_pid_p16_sr4_quarter_six_local2_20261119",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_p16_sr4_quarter_six_local2_20261119/training/status.json",
+          "mtime": 1795101857.098401,
+          "data": {
+            "status": "paused",
+            "optimizer_step": 775
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_p16_sr4_quarter_six_local2_20261119/training/status.json",
+          "mtime": 1795101857.098401,
+          "data": {
+            "status": "paused",
+            "optimizer_step": 775
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_pid_p16_t500_sixdata_20261118",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_p16_t500_sixdata_20261118/training/status.json",
+          "mtime": 1795080508.1916723,
+          "data": {
+            "status": "training",
+            "optimizer_step": 9528
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_p16_t500_sixdata_20261118/training/status.json",
+          "mtime": 1795080508.1916723,
+          "data": {
+            "status": "training",
+            "optimizer_step": 9528
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_pid_p8_t500_chi_aug_20261118",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_p8_t500_chi_aug_20261118/training/status.json",
+          "mtime": 1795101800.2336998,
+          "data": {
+            "status": "training",
+            "optimizer_step": 8043
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_p8_t500_chi_aug_20261118/training/status.json",
+          "mtime": 1795101800.2336998,
+          "data": {
+            "status": "training",
+            "optimizer_step": 8043
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_pid_patch8_sameres_t500_20261118",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_patch8_sameres_t500_20261118/training/status.json",
+          "mtime": 1795101796.040733,
+          "data": {
+            "status": "training",
+            "optimizer_step": 14175
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_patch8_sameres_t500_20261118/training/status.json",
+          "mtime": 1795101796.040733,
+          "data": {
+            "status": "training",
+            "optimizer_step": 14175
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_pid_patch8_sameres_three_20261118",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_patch8_sameres_three_20261118/training/status.json",
+          "mtime": 1795016698.0507572,
+          "data": {
+            "status": "paused",
+            "optimizer_step": 4242
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_patch8_sameres_three_20261118/training/status.json",
+          "mtime": 1795016698.0507572,
+          "data": {
+            "status": "paused",
+            "optimizer_step": 4242
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_pid_patch8_three_20261118",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_patch8_three_20261118/preflight_inverse/status.json",
+          "mtime": 1794972585.198355,
+          "data": {
+            "status": "probe_complete",
+            "optimizer_step": 3
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_patch8_three_20261118/preflight_log1p/status.json",
+          "mtime": 1794972660.0594501,
+          "data": {
+            "status": "probe_complete",
+            "optimizer_step": 3
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_dino_vae_decoder_pixel_lr1e6_six_cloud8_20261120",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_vae_decoder_pixel_lr1e6_six_cloud8_20261120/training/status.json",
+          "mtime": 1795179800.865596,
+          "data": {
+            "status": "training",
+            "optimizer_step": 16106
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_vae_decoder_pixel_lr1e6_six_cloud8_20261120/training/status.json",
+          "mtime": 1795179800.865596,
+          "data": {
+            "status": "training",
+            "optimizer_step": 16106
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "dvd_geometry_extra_20261121",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_native504/status.json",
+          "mtime": 1795233840.9063034,
+          "data": {
+            "status": "complete",
+            "time": 1795233840.898823
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/joint2500/status.json",
+          "mtime": 1795221062.5504138,
+          "data": {
+            "time": 1795221062.5387528,
+            "status": "complete"
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/da3_giant/status.json",
+          "mtime": 1795232816.1936202,
+          "data": {
+            "status": "complete",
+            "time": 1795232816.1780298
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/dino2500/status.json",
+          "mtime": 1795221102.9258513,
+          "data": {
+            "time": 1795221102.9191859,
+            "status": "complete"
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/dvd_geometry_extra_20261121/dvd11/status.json",
+          "mtime": 1795221113.7195752,
+          "data": {
+            "time": 1795221113.71094,
+            "status": "complete"
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "hypersim_test_comparison_20261120",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/hypersim_test_comparison_20261120/genception13b/status.json",
+          "mtime": 1795151118.7971668,
+          "data": {
+            "status": "complete"
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/hypersim_test_comparison_20261120/dvd_dino_fourdata2500/status.json",
+          "mtime": 1795152524.7338102,
+          "data": {
+            "status": "complete",
+            "step": 2500
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/hypersim_test_comparison_20261120/da3_giant/status.json",
+          "mtime": 1795151209.616604,
+          "data": {
+            "status": "complete"
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/hypersim_test_comparison_20261120/dvd11/status.json",
+          "mtime": 1795151442.390602,
+          "data": {
+            "status": "complete",
+            "step": 0
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "pid_diagnostics_native500_20261118",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/pid_diagnostics_native500_20261118/batch8/status.json",
+          "mtime": 1794969589.3632443,
+          "data": {
+            "time": 1794969589.352192,
+            "status": "complete"
+          }
+        }
+      ]
+    },
+    {
+      "experiment": "pid_vae_compatibility_20261118",
+      "statuses": [
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/pid_vae_compatibility_20261118/official_recheck/status.json",
+          "mtime": 1794989701.0278056,
+          "data": {
+            "time": 1794989701.0138006
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/pid_vae_compatibility_20261118/sr2_rgb_recheck_20261119/status.json",
+          "mtime": 1795073045.3287883,
+          "data": {
+            "time": 1795073045.318523
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/pid_vae_compatibility_20261118/text_interface_ablation/status.json",
+          "mtime": 1795015051.055049,
+          "data": {
+            "time": 1795015051.0372088
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/pid_vae_compatibility_20261118/sr1_rgb_recheck_20261119/status.json",
+          "mtime": 1795072804.9028902,
+          "data": {
+            "time": 1795072804.8934042
+          }
+        },
+        {
+          "path": "/mnt/sfs_turbo/DVD/experiments/pid_vae_compatibility_20261118/time_precision_ablation/status.json",
+          "mtime": 1794989855.5641572,
+          "data": {
+            "time": 1794989855.5485287
+          }
+        }
+      ]
+    }
+  ]
+}

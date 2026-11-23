@@ -25,3 +25,11 @@ This is a source snapshot of the existing Linux/Ascend NPU training environment,
 For upstream dependencies and model setup, see [README_UPSTREAM.md](README_UPSTREAM.md) and [requirements.txt](requirements.txt). For each experiment, inspect its launcher, `plan.json`, and Python imports; restore the referenced checkpoints and dataset manifests before launching. Geometry supervision also requires the exported calibration files where referenced.
 
 The training data mixture uses VKITTI, TartanAir, Hypersim, Spring, MVS-Synth, and UnrealStereo4K. This repository does not redistribute those datasets or their licenses.
+
+## 实验整理与结果
+
+- [分类总览、主要结论和最新完整评测](docs/EXPERIMENTS.md)
+- [53个实验代码目录的分类清单](docs/EXPERIMENT_CATALOG.md)
+- [可追溯的逐 checkpoint 指标 CSV](docs/results/depth_metrics.csv)
+
+该整理为2026-11-23的静态证据快照；不同输入尺寸、深度表示和对齐协议应分别比较。

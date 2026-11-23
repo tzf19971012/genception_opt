@@ -18,6 +18,31 @@ Based on [EnVision-Research/DVD](https://github.com/EnVision-Research/DVD), upst
 
 The other directories under `experiments/` preserve historical experiment implementations and comparisons.
 
+## Checkpoints
+
+Weights are hosted in [atian111/gencettion_opt](https://huggingface.co/atian111/gencettion_opt), at verified revision [`8874a922`](https://huggingface.co/atian111/gencettion_opt/tree/8874a922d35d757bc62f6d65888a276b4608578f).
+
+| Checkpoint | Download | Size | Description |
+| --- | --- | --- | --- |
+| Original DVD 1.1 | [dvd_1.1.safetensors](https://huggingface.co/atian111/gencettion_opt/resolve/8874a922d35d757bc62f6d65888a276b4608578f/original_dvd11/dvd_1.1.safetensors?download=true) | 4.49 GB | Unmodified upstream DVD 1.1 weights |
+| DVD + DINO, joint DiT LoRA / VAE decoder, step 15,500 | [trainer.pt](https://huggingface.co/atian111/gencettion_opt/resolve/8874a922d35d757bc62f6d65888a276b4608578f/optimized/checkpoint-step-015500/trainer.pt?download=true) | 9.27 GB | User-selected training checkpoint; includes decoder, DiT LoRA, optimizer and rank RNG states |
+
+Both uploaded weight files were verified against their local byte sizes and SHA-256 hashes; see the [checksum manifest](https://huggingface.co/atian111/gencettion_opt/blob/8874a922d35d757bc62f6d65888a276b4608578f/manifest.json). The optimized checkpoint is not a standalone full model: use the matching experiment code, Wan base/VAE assets, frozen DVD + DINO step-2,500 initialization and DINO backbone. These dependencies are referenced by the experiment's `joint_prior.py`; downloading the two files above alone is insufficient to reproduce optimized inference. Step 15,500 is a selected checkpoint, not a claim of the best historical result.
+
+## Joint fine-tuning results (step 15,500)
+
+This experiment jointly fine-tunes DiT LoRA and the Wan VAE decoder, initialized from DVD + DINO step 2,500. DiT base weights, DINO backbone/adapters, VAE encoder and post-quant convolution remain frozen. Training uses 384 × 672 RGB, a global batch size of 16, learning rate 1e-6, and a pixel-space inverse-depth objective: masked percentile-normalized L1 + 2 × multiscale gradient loss, without virtual-normal or latent loss. The six training domains are listed below.
+
+**The evaluated baseline is frozen DVD + DINO step 2,500 with the original VAE decoder, not the original DVD 1.1 download above.** Both branches receive identical 384 × 672 inputs. Evaluation clamps decoded channels to [-1, 1], averages channels, bilinearly resizes the score to native ground-truth resolution, and applies the same ground-truth-based inverse-depth affine alignment. These are aligned relative-depth metrics, not unaligned metric-depth results.
+
+| Dataset | Images | Baseline AbsRel ↓ | Step 15,500 AbsRel ↓ | AbsRel reduction | Baseline δ1 ↑ | Step 15,500 δ1 ↑ | Baseline RMSE ↓ | Step 15,500 RMSE ↓ |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| KITTI | 652 | 0.077496 | 0.072954 | 5.86% | 0.931956 | 0.936786 | 3.569971 | 3.463293 |
+| NYUv2 | 654 | 0.052433 | 0.051134 | 2.48% | 0.971704 | 0.972998 | 0.205484 | 0.203398 |
+| DIODE | 771 | 0.068672 | 0.062524 | 8.95% | 0.942291 | 0.948443 | 2.686042 | 2.526092 |
+
+One shared checkpoint is evaluated across all three complete evaluation sets (2,077 images total). AbsRel, δ1 and RMSE improve on all three sets relative to this baseline. Raw results and protocol are preserved in [results/joint_step15500/summary.json](results/joint_step15500/summary.json).
+
 ## Environment and data
 
 This is a source snapshot of the existing Linux/Ascend NPU training environment, not a self-contained installation. Launchers retain the original `/mnt/sfs_turbo` paths and environment locations. Adapt these paths before using another machine. Checkpoints, pretrained models, training/sample manifests, benchmark datasets, external dependency environments, logs, and caches are not bundled. Some experiment scripts import helpers from sibling experiment directories and require the external dependencies used by the original environment.

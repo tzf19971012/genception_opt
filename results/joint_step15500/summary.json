@@ -1,0 +1,67 @@
+{
+  "step": 15500,
+  "full": true,
+  "results": {
+    "KITTI": {
+      "count": 652,
+      "full": true,
+      "decoder_finetuned": {
+        "absrel": 0.07295445420479298,
+        "delta1": 0.9367856370370485,
+        "rmse": 3.463293476151757,
+        "l1": 0.14728185980140798,
+        "gradient": 0.023395692572523295,
+        "total": 0.19407324492360004
+      },
+      "dvd_same_input_baseline": {
+        "absrel": 0.07749645497854725,
+        "delta1": 0.9319557076069591,
+        "rmse": 3.569970500955481,
+        "l1": 0.1607008803710113,
+        "gradient": 0.026314133491104275,
+        "total": 0.21332914707896533
+      }
+    },
+    "NYUv2": {
+      "count": 654,
+      "full": true,
+      "decoder_finetuned": {
+        "absrel": 0.05113356118053307,
+        "delta1": 0.9729981660628266,
+        "rmse": 0.20339830565482617,
+        "l1": 0.13838874872785278,
+        "gradient": 0.016747962196417356,
+        "total": 0.1718846731491683
+      },
+      "dvd_same_input_baseline": {
+        "absrel": 0.05243280499700856,
+        "delta1": 0.971704238073024,
+        "rmse": 0.20548417485408146,
+        "l1": 0.13995317061821894,
+        "gradient": 0.017411797993107263,
+        "total": 0.17477676672262882
+      }
+    },
+    "DIODE": {
+      "count": 771,
+      "full": true,
+      "decoder_finetuned": {
+        "absrel": 0.06252434541805993,
+        "delta1": 0.9484432976471713,
+        "rmse": 2.526091544666839,
+        "l1": 0.17913623615113677,
+        "gradient": 0.005506746947309957,
+        "total": 0.190149730305766
+      },
+      "dvd_same_input_baseline": {
+        "absrel": 0.06867249316880465,
+        "delta1": 0.9422913442860199,
+        "rmse": 2.686042268750622,
+        "l1": 0.1980687606470942,
+        "gradient": 0.009284609159570665,
+        "total": 0.2166379790284445
+      }
+    }
+  },
+  "protocol": "fixed RGB384x672 to frozen DVD+DINO; joint DiT LoRA and decoder versus independently frozen DVD+DINO2500 original decoder; both clamp rawchannels [-1,1] then mean; score bilinear resized to native GT; identical inverse affine; matches fixed-input third-scheme benchmark protocol"
+}

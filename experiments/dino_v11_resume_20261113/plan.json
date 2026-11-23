@@ -1,0 +1,48 @@
+{
+  "status": "two_npu_bs4_training_verified",
+  "initialization": "/mnt/sfs_turbo/DVD/ckpt/dvd_1.1.safetensors",
+  "baseline": "existing DVD LoRA resumed without merging",
+  "augmented": "same DVD LoRA plus zero initialized residual DINO adapters",
+  "dino": "facebook/dinov2-large frozen",
+  "injection_blocks": [
+    9,
+    19,
+    29
+  ],
+  "dino_bottleneck": 128,
+  "training_data": [
+    "VKITTI",
+    "TartanAir",
+    "Hypersim"
+  ],
+  "held_out": "DIODE is test only; no training or checkpoint selection",
+  "data_readiness": "VKITTI complete; TartanAir and Hypersim still downloading; full-data training not launched",
+  "preflight": "strict DVD load, zero-adapter prediction equality, finite LoRA and adapter gradients, no frozen-model gradients; single-image smoke check, video temporal path separately required",
+  "training_parameters": "pending full-data manifest and memory probe; no long training launched",
+  "training_data_current": "VKITTI only: Scene01/02/06; available-data phase while other datasets download",
+  "dino_pid": 1972610,
+  "dino_card": 1,
+  "baseline_queue_pid": 1981060,
+  "baseline_card": 4,
+  "baseline_status": "paused at3 steps; card4 reassigned to DVD+DINO per user request",
+  "lr": 1e-05,
+  "microbatch_clips": 1,
+  "gradient_accumulation": 1,
+  "effective_clips": 8,
+  "clip_frames": 9,
+  "spatial_resolution": [
+    384,
+    672
+  ],
+  "new_optimizer_steps": 10000,
+  "remaining": "Three-dataset mixed-data stage pending download and a separate frozen manifest; not silently enabled in this run",
+  "split_note": "Scene18/20 are held out from our continuation only; original DVD published weights may have seen these VKITTI scenes",
+  "active_run": "formal_vkitti_dino_2npu_bs4",
+  "active_cards": [
+    1,
+    4
+  ],
+  "world_size": 2,
+  "microbatch_clips_per_rank": 4,
+  "resume_step": 72
+}

@@ -1,0 +1,33 @@
+{
+  "experiment_id": "dvd11_baseline_three_20261116",
+  "physical_cards": [
+    3,
+    4,
+    5
+  ],
+  "world_size": 3,
+  "microbatch": 8,
+  "global_batch": 24,
+  "steps": 2500,
+  "datasets": [
+    "VKITTI",
+    "TartanAir",
+    "Hypersim"
+  ],
+  "dino": false,
+  "re10k": false,
+  "dl3dv": false,
+  "loss": "latent x-MSE + .5 spatial/temporal latent gradient L1",
+  "initialization": "official DVD1.1; fresh optimizer",
+  "lr": 1e-05,
+  "lora_rank": 512,
+  "vae_frozen": true,
+  "evaluation_every": 500,
+  "evaluation_card": 3,
+  "evaluation_datasets": {
+    "KITTI": 652,
+    "NYUv2": 654,
+    "DIODE": 771
+  },
+  "budget_caveat": "global24 vs prior DINO global16; historical DINO initialized through earlier training stages, not strictly matched budget"
+}

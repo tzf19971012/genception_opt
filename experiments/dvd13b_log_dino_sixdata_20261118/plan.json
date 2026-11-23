@@ -1,0 +1,56 @@
+{
+  "mode": "DVD1.1+log-depth+DINO",
+  "cards": 8,
+  "global_batch": 16,
+  "microbatch": 2,
+  "accumulation": 1,
+  "lr": 5e-05,
+  "steps": 30000,
+  "source": "published DVD1.1 inverse-pretrained weights, zero-init DINO adapters, fresh AdamW",
+  "domains": [
+    "vkitti",
+    "tartanair",
+    "hypersim",
+    "spring",
+    "mvs",
+    "unreal"
+  ],
+  "excluded": [
+    "Replica",
+    "RE10K",
+    "DL3DV"
+  ],
+  "resolution": [
+    384,
+    672
+  ],
+  "normalization": "log(max(depth,1e-4)); clip-shared valid2/98percentiles; [0,1] then VAE [-1,1]",
+  "new_data": "/mnt/sfs_turbo/DVD/experiments/six_domain_data_20261118",
+  "evaluation": "full KITTI652 NYUv2654 DIODE771 every500, log-affine fit then exp, report only",
+  "known_bias": "published DVD pretrained on inverse; this adapts inherited weights to log targets",
+  "files_sha256": {
+    "train.py": "4743ebac1c83841791b81788c82413ccd46c7d7cb92676853bbca0f22a02731d",
+    "new_loader.py": "49a1775c015a76ba055073e80693d020b33b2e8da79d2c455fb12a00a1256e48",
+    "full_benchmark.py": "9b9110f2023ea51704b2197e23e2c4633f90a2ce83e6262e1a812812a3c1abb1",
+    "hypersim_loader.py": "2529c3e93c245784cf91f353d9eb98663e934ef18873f501437bdace67e48ef8",
+    "tartanair_loader.py": "e845368c2645fd41cf490a19018950e9e325936e66a1801007c1097e8b4c8469"
+  },
+  "scheduler": {
+    "warmup_steps": 200,
+    "start_factor": 0.01,
+    "decay_steps": 20000,
+    "final_factor": 0.1,
+    "reference": "MarigoldV2 official config base_lr5e-5; unscaled warmup and decay lengths adapted to30k run"
+  },
+  "checkpoint_retention": "latest2 ready checkpoints; all metrics retained",
+  "new_manifest_sha256": {
+    "spring": "aaa905ebf787058c92f6c24fa170f6eda244cbbf87f7d5ac6a63dcafb48d2dae",
+    "mvs": "87861af7d0fa04a3e11b776c04b9abd0f705919bbd8bbb50dd244c72a9b91079",
+    "unreal": "2e56e38147380445c91f172283e0156f075608fee68c9ac0658e2fc473bf7058"
+  },
+  "new_data_counts": {
+    "spring": 5000,
+    "mvs": 12000,
+    "unreal": 7720
+  }
+}

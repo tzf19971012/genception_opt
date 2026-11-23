@@ -1,0 +1,45 @@
+{
+  "created_at": 1794932961.2599363,
+  "backbone": "public DVD1.1 inverse-pretrained plus DINOv2-large zero-init adapters",
+  "optimizer": "fresh AdamW lr1e-5",
+  "world_per_arm": 8,
+  "microbatch": 2,
+  "accumulation": 1,
+  "global_batch": 16,
+  "steps": 2500,
+  "resolution": [
+    384,
+    672
+  ],
+  "video_frames": 9,
+  "domains": [
+    "vkitti",
+    "tartanair",
+    "hypersim",
+    "re10k"
+  ],
+  "loss": "latent x-MSE +0.5 spatial/temporal latent gradient L1, both arms identical",
+  "representations": [
+    "inverse",
+    "log1p depth"
+  ],
+  "normalization": "clip-shared valid p2/p98 to [0,1], then VAE pixel preprocessing [-1,1]",
+  "known_bias": "published DVD1.1 inverse-pretraining shared by both arms; adaptation comparison, not pretraining from scratch",
+  "evaluation_every": 500,
+  "report_only": true,
+  "data_scope": "existing audited available subsets",
+  "files_sha256": {
+    "train_pair.py": "ffd90b9ac2f7c64b39805550fdaba123e12e4cc63b51fda2c088fd2bd1a3c46f",
+    "representation.py": "c231505341f6591f4392aab322ac359ea5e20107d62ce7be563d990a1f8dae5f",
+    "test_representation.py": "524985c4eccf31cd27ff74d0fcc58a213c2ef02f94e4bff9383131401b3eaee8",
+    "run_cloud.sh": "5e27ba00afac162e329e05c8d7f2b2190faf9d3ee5e332f2deba02c1bd3f1f15",
+    "tartanair_loader.py": "e845368c2645fd41cf490a19018950e9e325936e66a1801007c1097e8b4c8469",
+    "hypersim_loader.py": "2529c3e93c245784cf91f353d9eb98663e934ef18873f501437bdace67e48ef8",
+    "re10k_loader.py": "99fd48f8dc103e4bfb44aed456720ea7e884972c3f98090085c4dddf851f2471",
+    "vkitti_videos.json": "6dc0bc05bb4e85f939bf23fd8320c50127a21d0e0ed511d751ababce07314c67",
+    "tartanair_manifest.json": "1af66a88fc9dd9d025f87aef722fc4cad0db6eecde6c37ec0cf90a1540820441",
+    "hypersim_manifest.json": "6bddd1373cbfcd6293d05114066704d23948a3453ea4faad3097d21720608ca3",
+    "re10k_manifest.json": "99005de830d56bc766e87608b5a6958d6af882e184a24b4a40ee573d13b4eb73"
+  },
+  "sampling_rng": "independent Python Random per rank, restored and saved separately from model/evaluation state"
+}

@@ -1,0 +1,23 @@
+{
+  "source_step": 631,
+  "source": "/mnt/sfs_turbo/DVD/experiments/dino_fivedata_cloud8_resume631_20261116/source/trainer.pt",
+  "source_world": 4,
+  "new_world": 8,
+  "microbatch": 2,
+  "accumulation": 1,
+  "global_batch": 16,
+  "learning_rate": 1e-05,
+  "max_steps": 2000,
+  "optimizer_restored": true,
+  "rank_rng": "old0-3 restored; new4-7 distinct deterministic seeds; not bitwise equivalent",
+  "datasets": [
+    "VKITTI",
+    "TartanAir",
+    "Hypersim",
+    "RE10K",
+    "DL3DV"
+  ],
+  "evaluation_every": 500,
+  "local_status": "safely paused631",
+  "train_sha256": "cf40744db45bff37b4cdc5c894d8ebe7fb71ab5abe7aba57e431644ce73c16ca"
+}

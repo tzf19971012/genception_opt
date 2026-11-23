@@ -1,0 +1,83 @@
+{
+  "patch_size": 8,
+  "seed": 42,
+  "representations": [
+    "inverse"
+  ],
+  "training_domains": [
+    "hypersim",
+    "tartanair",
+    "vkitti"
+  ],
+  "source_step": 2500,
+  "first_stage_frozen": true,
+  "first_stage_resolution": "native padded16; same tensor as PiD",
+  "pid_resolution": "native padded16; same tensor as first stage",
+  "training_steps": 30000,
+  "lr": 3e-05,
+  "world_size_per_run": 8,
+  "microbatch": 1,
+  "accumulation": 2,
+  "global_batch": 16,
+  "loss": "L1+2gradient, noVNL in both arms",
+  "eval_every": 500,
+  "evaluation": "full KITTI652 NYU654 DIODE771; target-aware LS affine plus common inverse-affine diagnostic; VAE baseline same fixed stage1",
+  "init": "same official QwenImage-compatible PiD teacher BF16; full strict load with audited area-pooled patch-dependent projections; fresh identity CPM",
+  "limitations": [
+    "adaptation differs from paper FLUX2-compatible backbone",
+    "patch16 historical run differs in training-domain mixture and batch; cannot isolate patch effect from it alone",
+    "no guaranteed benchmark improvement; test metrics never select training checkpoint"
+  ],
+  "files_sha256": {
+    "augmentation.py": "4782b555fa5252815fe744e1c5a1d351eabd691784cbb4605d9389721f3314b2",
+    "pid_depth.py": "77dacf06dbdcccbee4cf2976bd70dd2318fc744dca50fe6470ad9c927080f056",
+    "run_cloud.sh": "36e627d4319be2b10b94893bf3c90dbddf55e089903ace1051f7ad4ca648fb77",
+    "prepare_text.py": "e7f4cb56c1048b1c9e15ea6c2faa9e2f9dbb5721fbe210e85618a1f257322a87",
+    "resolution.py": "dc23e5aa21df6a38168be87431f5094fec8579e0ca827db2d458d639488066bd",
+    "vkitti_intrinsics.json": "f0d4b99f134766f5492d82f47ed76ce3407b3e8a43d6e1663dab7ee0dd133b44",
+    "dvd_prior.py": "9fcc72432a69fa028d7a7cb09266e858f7fa0bd39dcd5992c153a4e4f70338be",
+    "training_manifest.jsonl": "c502fbc77af590c2118e2f6385146859fb614792d597f53556e3c63c2518053c",
+    "hypersim_camera_parameters.csv": "0b40e0884ba2458e7bdcdbb27de46a4ec6eacbfbbb4ef0d70188d78098cebdc9",
+    "fixed_depth_prompt_chi300.pt": "4b3913211837b8ba9f524f8f96cab7f2019404e4430c7cc57ac1f9b98c0569dc",
+    "protocol_acceptance.json": "aab71556055f80f31c96f101cc3a77a4943d4f1619a1793e82112e53aaf7b38a",
+    "text_cache_acceptance.json": "892cb5241bdc94e042548e8d79f8a07b29d0070fc9f8fc9b4ff65b804f240b28",
+    "evaluation.py": "09e16636d038a716b279f749fffbf2e8fa477271b92d76ace54e4681ab1d43d4",
+    "training_data.py": "aa45885a6b3461266bb7f07caaac19573f2394e304a62272ba41d16f645635bf",
+    "train_distributed.py": "1d0689ade60c1319847be2195714329ee7ade19e15b841f3a5122fb6a55337ce",
+    "depth_core.py": "099936a9a037f3f6c875e0f295a882e160d342ae0395494c3fb31620d23b0e61",
+    "run_resume30k.sh": "e98379c1565413f065830596d76cff9e928ecb61d52130be0eb856c1ef6854f2"
+  },
+  "sr_scale": 1,
+  "initialization": "same official PiD weights + patch8 adaptation + identity CPM, fresh AdamW, seed42",
+  "normalized_timestep": 0.5,
+  "timestep_scale": 1000.0,
+  "network_timestep": 500.0,
+  "timestep_dtype": "float32",
+  "status": "ready_for_cloud_submission",
+  "control_run": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_patch8_sameres_t500_20261118",
+  "text_protocol": "official_CHI_BOS_plus_last299_fixed300",
+  "fixed_prompt": "A depth map of the scene.",
+  "augmentation": {
+    "horizontal_flip_probability": 0.5,
+    "gamma_probability": 0.5,
+    "gamma_range": [
+      0.8,
+      1.2
+    ],
+    "paired_rgb_depth_mask": true,
+    "training_only": true,
+    "independent_rng": true
+  },
+  "comparison": "combined official text encoding + image augmentation vs current control; cannot attribute combined gain to text alone",
+  "replaces_job": "bda02fbd-7489-40f6-ba5f-90168c3fab53",
+  "checkpoint_rng_includes_augmentation": true,
+  "budget_extension": {
+    "previous_target": 3000,
+    "new_target": 30000,
+    "resume_checkpoint": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_p8_t500_chi_aug_20261118/training/checkpoint-step-000055/trainer.pt",
+    "resume_step": 55,
+    "previous_job": "3faf438e-af52-4e28-9549-5ed4380a52ed",
+    "optimizer_restored": true,
+    "all_8_rank_rng_restored": true
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "Scene01/15-deg-left/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene01/15-deg-right/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene01/30-deg-left/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene01/30-deg-right/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene01/clone/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene01/fog/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene01/morning/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene01/overcast/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene01/rain/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene01/sunset/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene02/15-deg-left/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene02/15-deg-right/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene02/30-deg-left/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene02/30-deg-right/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene02/clone/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene02/fog/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene02/morning/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene02/overcast/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene02/rain/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene02/sunset/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene06/15-deg-left/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene06/15-deg-right/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene06/30-deg-left/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene06/30-deg-right/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene06/clone/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene06/fog/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene06/morning/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene06/overcast/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene06/rain/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene06/sunset/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene18/15-deg-left/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene18/15-deg-right/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene18/30-deg-left/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene18/30-deg-right/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene18/clone/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene18/fog/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene18/morning/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene18/overcast/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene18/rain/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene18/sunset/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene20/15-deg-left/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene20/15-deg-right/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene20/30-deg-left/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene20/30-deg-right/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene20/clone/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene20/fog/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene20/morning/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene20/overcast/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene20/rain/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ],
+  "Scene20/sunset/intrinsic.txt": [
+    725.0087,
+    725.0087,
+    620.5,
+    187.0
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "created_at": 1794960685.5703726,
+  "source_code": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_inverse_fresh30k_20261118",
+  "mode": "depth",
+  "initialization": "original pretrained PiD; fresh AdamW, seed42; frozen DVD+DINO fourdata2500",
+  "steps": 30000,
+  "cards": 8,
+  "microbatch": 1,
+  "accumulation": 8,
+  "global_batch": 64,
+  "lr": 3e-05,
+  "resolution": "PiD original source RGB without resize/crop; pad bottom/right16; original depth GT with invalid padding; first-stage RGB floor half H,W then replicate pad16",
+  "loss": "normalized inverse depth L1+2gradient; no VNL",
+  "eval_every": 500,
+  "evaluation": "full original benchmark images; inverse-affine alignment; explicit half-resolution DVD baseline; not directly controlled against old fixed384x672 run",
+  "files_sha256": {
+    "train_distributed.py": "e2efb287c904c9e9d07bdab5c1f45a3bb7044ac4ee96fef3f7c8205cfd844b79",
+    "training_data.py": "aa45885a6b3461266bb7f07caaac19573f2394e304a62272ba41d16f645635bf",
+    "evaluation.py": "cfb32c2f4b3aa34009bc5760231663009ebdbcfd87e4339f7e463d19552c9c5e",
+    "resolution.py": "dc23e5aa21df6a38168be87431f5094fec8579e0ca827db2d458d639488066bd",
+    "depth_core.py": "1476fabd9e2f1dad68ae9a071f568147d964933a0a5b3ff384f1f9d88cd16c2e",
+    "pid_depth.py": "f1b8af380848a2d5d4c3c91c528ee980bf72cedd0e55072fad0c2a01fd45ce35",
+    "dvd_prior.py": "9fcc72432a69fa028d7a7cb09266e858f7fa0bd39dcd5992c153a4e4f70338be",
+    "hypersim_camera_parameters.csv": "0b40e0884ba2458e7bdcdbb27de46a4ec6eacbfbbb4ef0d70188d78098cebdc9",
+    "vkitti_intrinsics.json": "f0d4b99f134766f5492d82f47ed76ce3407b3e8a43d6e1663dab7ee0dd133b44"
+  }
+}

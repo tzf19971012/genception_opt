@@ -1,0 +1,47 @@
+{
+  "mode": "read-only geometry compatibility and depth diagnostic",
+  "cards": 8,
+  "pid_checkpoint": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_fullprior_sr4_resize_probe8_20261120/fixed_pid_step2500.pt",
+  "pid_step": 2500,
+  "prior_checkpoint": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_decoder_20261117/frozen_prior_step2500.pt",
+  "dvd_rgb_hw": [
+    384,
+    672
+  ],
+  "dvd_latent": [
+    16,
+    48,
+    84
+  ],
+  "pid_rgb_hw": [
+    1536,
+    2688
+  ],
+  "pid_output_hw": [
+    1536,
+    2688
+  ],
+  "final_depth_hw": [
+    384,
+    672
+  ],
+  "patch": 16,
+  "sr_scale": 4,
+  "timestep": 500,
+  "training": false,
+  "arms": [
+    "full_DVD_WanVAE",
+    "quarter_DVD_PiD_current",
+    "full_DVD_PiD_sr4_then_area_downsample"
+  ],
+  "datasets": [
+    "KITTI",
+    "NYUv2",
+    "DIODE"
+  ],
+  "samples_per_dataset": 8,
+  "selection": "8 evenly spaced deterministic indices, same images every arm",
+  "gt_policy": "RGB bilinear resize to384x672, depth+valid nearest resize; all metrics on exactly same384x672 GT",
+  "limitation": "existing PiD weights were finetuned on quarter DVD latents and384x704 output; fullprior4x path is an inference transfer diagnostic, not evidence of attainable finetuned ceiling",
+  "files_sha256": {}
+}

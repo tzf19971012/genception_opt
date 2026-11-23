@@ -1,0 +1,40 @@
+{
+  "source": "/mnt/sfs_turbo/DVD/experiments/dino_fourdata_pixel_from2500_20261116/source/trainer.pt",
+  "source_step": 2500,
+  "target_step": 4500,
+  "new_updates": 2000,
+  "data": [
+    "VKITTI",
+    "TartanAir",
+    "Hypersim",
+    "RE10K"
+  ],
+  "cards": 8,
+  "microbatch": 1,
+  "accumulation": 2,
+  "global_batch": 16,
+  "learning_rates": {
+    "lora": 1e-05,
+    "dino_adapter": 1e-05,
+    "decoder": 1e-05
+  },
+  "loss": "masked normalized inverse-depth pixel L1 +0.5 spatial/temporal gradient L1; no latent MSE",
+  "trainable": [
+    "DiT LoRA",
+    "DINO adapter",
+    "Wan VAE decoder"
+  ],
+  "frozen": [
+    "DINO backbone",
+    "VAE encoder",
+    "postquant conv"
+  ],
+  "optimizer": "source LoRA adapter AdamW restored; decoder group new",
+  "eval_every": 500,
+  "evaluation": {
+    "KITTI": 652,
+    "NYUv2": 654,
+    "DIODE": 771
+  },
+  "code_sha256": "a9cbf75db6be6d8f7a8fa1d58d1f7cb358147bbb1face228d85f4a9a3644eede"
+}

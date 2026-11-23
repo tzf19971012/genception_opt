@@ -1,0 +1,45 @@
+{
+  "patch_size": 16,
+  "normalized_timestep": 0.5,
+  "network_timestep": 500.0,
+  "timestep_scale": 1000.0,
+  "timestep_dtype": "float32",
+  "first_stage": "frozen DVD+DINO step2500",
+  "input_resolution": [
+    384,
+    672
+  ],
+  "prediction": "direct normalized inverse depth",
+  "loss": "L1+2gradient, noVNL",
+  "domains": {
+    "vkitti": 320,
+    "tartanair": 738,
+    "hypersim": 59541,
+    "re10k": 7868
+  },
+  "world_size": 8,
+  "microbatch": 8,
+  "accumulation": 1,
+  "global_batch": 64,
+  "lr": 3e-05,
+  "steps": 30000,
+  "seed": 42,
+  "eval_every": 500,
+  "initialization": "fresh official PiD, fresh identity CPM, fresh AdamW; no old depth checkpoint loaded",
+  "replaces_job": "9080810e-aaf0-46ae-870c-bf1c2200c74f",
+  "files_sha256": {
+    "pid_depth.py": "d615ffb870dbc2094d3b80487ae79f4d808ac78632ee123103998303d78a2d21",
+    "run_cloud.sh": "f0ceb08f3ba31e0d4d80e4ff8f902434e8478ad0a0bb01cc9946e876733b431c",
+    "dvd_prior.py": "9fcc72432a69fa028d7a7cb09266e858f7fa0bd39dcd5992c153a4e4f70338be",
+    "hypersim_camera_parameters.csv": "0b40e0884ba2458e7bdcdbb27de46a4ec6eacbfbbb4ef0d70188d78098cebdc9",
+    "evaluation.py": "bf413d9f4e2a56b45e2b514c152b7678985c3817f64f337337a8dc118d9cd332",
+    "training_data.py": "312e0bc491064c51e3ca9f2a3758efd9ffda7241240efecdc938ac98b38cd421",
+    "train_distributed.py": "ee1061b8cfc04ffcfc7247969de6b2b366330038be02a17d03b094ca0d283e67",
+    "depth_core.py": "1476fabd9e2f1dad68ae9a071f568147d964933a0a5b3ff384f1f9d88cd16c2e",
+    "vkitti_intrinsics.json": "f0d4b99f134766f5492d82f47ed76ce3407b3e8a43d6e1663dab7ee0dd133b44"
+  },
+  "inputs_sha256": {
+    "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_decoder_20261117/training_manifest.jsonl": "32a500a9f7cbb4dabd813a377e072f28b8f8952b35bd7dd60775f66e9d182468",
+    "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_decoder_20261117/fixed_depth_prompt.pt": "d76902780ec0021eeda23528630ca92afe18e4959ca5fde4dfc91706e0aac9cb"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "mode": "DVD+DINO low-resolution adaptation",
+  "cards": 8,
+  "world_size": 8,
+  "microbatch": 2,
+  "global_batch": 16,
+  "steps": 30000,
+  "lr": 1e-05,
+  "source_checkpoint": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_decoder_20261117/frozen_prior_step2500.pt",
+  "source_step": 2500,
+  "optimizer": "fresh AdamW; source weights preserved",
+  "training_rgb_hw": [
+    96,
+    176
+  ],
+  "training_gt_hw": [
+    96,
+    176
+  ],
+  "latent_hw": [
+    12,
+    22
+  ],
+  "trainable": "DVD rank512 LoRA + learned DINO adapters",
+  "frozen": "VAE, DINO backbone, DiT base",
+  "domains": [
+    "vkitti",
+    "tartanair",
+    "hypersim",
+    "spring",
+    "mvs",
+    "unreal"
+  ],
+  "excluded": [
+    "RE10K",
+    "Replica"
+  ],
+  "loss": "original latent MSE +0.5 spatial latent gradient; normalized inverse depth",
+  "single_image": true,
+  "augmentation": "none; resolution adaptation",
+  "evaluation_every": 500,
+  "full_initial_baseline": true,
+  "evaluation": "decoded low depth vs low GT, no upsampling, full3bench same pad64-quarter policy as PiD",
+  "files_sha256": {
+    "run_cloud.sh": "0a30f0da29520893aa8328f751795db00fd9a93a1596ad44dadb0b89a60ee052",
+    "training_data_base.py": "ad97e54602645bc228316288e1b396634300da88203a507cc9e2b1d5730b3ca3",
+    "resolution.py": "ba2565e081e1e3553a773a7b7710cc8e55284304bebf1bd732afc873de432d27",
+    "vkitti_intrinsics.json": "f0d4b99f134766f5492d82f47ed76ce3407b3e8a43d6e1663dab7ee0dd133b44",
+    "preflight.py": "feb8dbdc98c2533725b0907ccc84482416cfcdc74ab3589d86c88cf78336cc43",
+    "training_manifest.jsonl": "de06c74351b9a8bebf69ece91430f1e94e7fc6f4c05dc8c4596e8b6b30728627",
+    "hypersim_camera_parameters.csv": "0b40e0884ba2458e7bdcdbb27de46a4ec6eacbfbbb4ef0d70188d78098cebdc9",
+    "evaluation.py": "7de4589ac6eb6d808273c5373da8710e22db51f6d9b62dcd72a15ea400afe155",
+    "training_data.py": "9fb16b9053d445ba4486bea032ea532cdd58986eec6c0e32dd11cad326b12439",
+    "train.py": "2f6e2ae23b3cf74fe472c1c1627145f50fa45c34e1c3c58298c7730542ad86a6",
+    "model.py": "2743e0d3bf1c7bfafde2b7f69c49b92a9931767f577f53bd49076f0877bb821a"
+  }
+}

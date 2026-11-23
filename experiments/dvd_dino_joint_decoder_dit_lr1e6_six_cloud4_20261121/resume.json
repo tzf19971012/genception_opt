@@ -1,0 +1,1 @@
+{"checkpoint": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_joint_decoder_dit_lr1e6_six_cloud4_20261121/resume_trainer.pt", "source_checkpoint": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_joint_decoder_dit_lr1e6_six_cloud8_20261120/training/checkpoint-step-002500/trainer.pt", "step": 2500}

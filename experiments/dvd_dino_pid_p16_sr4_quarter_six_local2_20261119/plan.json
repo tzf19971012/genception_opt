@@ -1,0 +1,71 @@
+{
+  "mode": "fresh PiD depth finetuning",
+  "host": "212",
+  "cards": [
+    2,
+    6
+  ],
+  "world_size": 2,
+  "microbatch": 1,
+  "accumulation": 8,
+  "global_batch": 16,
+  "steps": 30000,
+  "lr": 3e-05,
+  "eval_every": 500,
+  "patch_size": 16,
+  "sr_scale": 4,
+  "prior_rgb_scale": 0.25,
+  "prior_frozen": true,
+  "train_only": "full PiD including adapter and identity CPM",
+  "source_checkpoint": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_decoder_20261117/frozen_prior_step2500.pt",
+  "text_protocol": "official CHI fixed300",
+  "training_hw": [
+    384,
+    672
+  ],
+  "padded_training_hw": [
+    384,
+    704
+  ],
+  "prior_training_hw": [
+    96,
+    176
+  ],
+  "domains": [
+    "vkitti",
+    "tartanair",
+    "hypersim",
+    "spring",
+    "mvs",
+    "unreal"
+  ],
+  "excluded": [
+    "RE10K",
+    "Replica"
+  ],
+  "loss": "inverse depth p2/p98 L1+2gradient; VNL0",
+  "augmentation": "paired horizontal flip0.5; RGB gamma0.5 in[0.8,1.2]",
+  "per_process_memory_fraction": 0.64,
+  "files_sha256": {
+    "augmentation.py": "6701d6ca366a43f3d004cb7f82930b013f9ed14704d12797c021fe4e5b778b59",
+    "pid_depth.py": "e675486a61aa9bf43918e71e93734b88d250b6ca7fceaefcfd580a3df4008c36",
+    "training_data_base.py": "ad97e54602645bc228316288e1b396634300da88203a507cc9e2b1d5730b3ca3",
+    "resolution.py": "ba2565e081e1e3553a773a7b7710cc8e55284304bebf1bd732afc873de432d27",
+    "vkitti_intrinsics.json": "f0d4b99f134766f5492d82f47ed76ce3407b3e8a43d6e1663dab7ee0dd133b44",
+    "dvd_prior.py": "9fcc72432a69fa028d7a7cb09266e858f7fa0bd39dcd5992c153a4e4f70338be",
+    "training_manifest.jsonl": "de06c74351b9a8bebf69ece91430f1e94e7fc6f4c05dc8c4596e8b6b30728627",
+    "hypersim_camera_parameters.csv": "0b40e0884ba2458e7bdcdbb27de46a4ec6eacbfbbb4ef0d70188d78098cebdc9",
+    "fixed_depth_prompt_chi300.pt": "4b3913211837b8ba9f524f8f96cab7f2019404e4430c7cc57ac1f9b98c0569dc",
+    "evaluation.py": "4e51af73d78a391cbc10a4ee7f9e4b4d5188218310dce6576ac9b8b3d2ba99a6",
+    "training_data.py": "9fb16b9053d445ba4486bea032ea532cdd58986eec6c0e32dd11cad326b12439",
+    "train_distributed.py": "9d1edac62a0f456867bcb9dea8fbcc5522e70e456411395ca51407840864e0ce",
+    "depth_core.py": "099936a9a037f3f6c875e0f295a882e160d342ae0395494c3fb31620d23b0e61",
+    "run_local.sh": "f5489acb1337f59275d89f264e32453ab895cafc3ce2241d9ea25fdafb0e1063",
+    "cpu_sync.py": "238c85bf75a991374bce736f40f8c21139aad557beb463a598e2edbc8719e28a",
+    "cpu_dist.py": "bf38885057276691b3aec510e447530b32707958e3e1444f4ef5e3b10cf6fe59"
+  },
+  "hccl_base_port": 49152,
+  "communication_backend": "direct_native_cpu_gloo_fp32_gradient_mean",
+  "cpu_only_barrier": "direct Gloo CPU tensor allreduce",
+  "evaluation_memory": "clear gradients; temporarily CPU-offload Adam moments; restore after full native evaluation"
+}

@@ -1,0 +1,58 @@
+{
+  "base_model": "/mnt/sfs_turbo/t00845730/Wan2.1-I2V-14B-720P",
+  "bf16_model": "/mnt/sfs_turbo/DVD/experiments/dvd14b_i2v_pair_20261116/pretrained_bf16",
+  "dino_weights": "/mnt/sfs_turbo/DVD/experiments/dino_v11_resume_20261113/dino_weights",
+  "seed": 42,
+  "height": 384,
+  "width": 672,
+  "frames": 9,
+  "lora_rank": 64,
+  "learning_rate": 3e-05,
+  "accumulation": "variable1or2 per rank",
+  "microbatch": 1,
+  "world_per_arm": 16,
+  "global_batch_per_arm": 24,
+  "max_steps": 10000,
+  "checkpoint_every": 500,
+  "dino_blocks": [
+    9,
+    19,
+    29
+  ],
+  "disk_guard_bytes": 103079215104,
+  "training": [
+    "vkitti",
+    "tartanair",
+    "hypersim"
+  ],
+  "domain_schedule": "VKITTI T9, TartanAir T9, Hypersim T1 in a3update cycle; equal clip/image counts",
+  "regression": "deterministic single step t500; input RGB Wan latent; output disparity Wan latent; no noise/FM objective",
+  "i2v_adaptation": "retain36channel input; concatenate RGB16+observed_mask4+RGB16; real frozen CLIP first RGB; blank text embedding; no target depth in conditions",
+  "initialization": "Each own step1000; restore model optimizer and all16rank RNG; explicitly override optimizer LR only",
+  "evaluations": {
+    "every": 500,
+    "datasets": {
+      "KITTI": 652,
+      "NYUv2": 654,
+      "DIODE": 771
+    },
+    "protocol": "same public processed splits and per-image inverse-depth affine GT alignment as existing DVD experiments; report-only, not train/selection"
+  },
+  "source_manifests": {
+    "vkitti_videos.json": "6dc0bc05bb4e85f939bf23fd8320c50127a21d0e0ed511d751ababce07314c67",
+    "tartanair_manifest.json": "1af66a88fc9dd9d025f87aef722fc4cad0db6eecde6c37ec0cf90a1540820441",
+    "hypersim_manifest.json": "6bddd1373cbfcd6293d05114066704d23948a3453ea4faad3097d21720608ca3",
+    "validation_manifest.json": "b0169a757408995c491f1e8fc1c2347bd4cc278edfe33491de95a8b139ae19b5"
+  },
+  "total_cloud_cards": 16,
+  "resource_change": "user stopped pixel decoder andRGB NVS and reprioritized their16cards to14B; two independent16card single-worker jobs",
+  "parent_plan_sha256": "16b5129cb2dc98fdaed01ee65ab324b7064964424cd352bd312d982581009a5f",
+  "rank_accumulation": "8ranks2samples and8ranks1sample; alternating rank parity each update",
+  "gradient_normalization": "loss/(24/16), HCCL sum then /16 gives mean over24samples",
+  "parent_root": "/mnt/sfs_turbo/DVD/experiments/dvd14b_i2v_16each_20261116",
+  "comparison": "DINO-only continuation from own exact1500; restore model AdamW all16rank RNG; LR override to3e-5; full evaluation every500; never use test metrics for model selection",
+  "resume_step": 1500,
+  "arms": [
+    "dino"
+  ]
+}

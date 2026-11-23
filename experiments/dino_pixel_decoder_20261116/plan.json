@@ -1,0 +1,30 @@
+{
+  "name": "dino_pixel_decoder_20261116",
+  "source_step": 2834,
+  "source": "/mnt/sfs_turbo/DVD/experiments/dino_pixel_decoder_20261116/source/trainer.pt",
+  "source_original": "/mnt/sfs_turbo/DVD/experiments/dino_threedata_cloud4_20261114/training/last.pt",
+  "cards": 8,
+  "microbatch": 1,
+  "accumulation": 2,
+  "global_batch": 16,
+  "new_updates": 2000,
+  "final_step": 4834,
+  "dit": "existing rank512 LoRA, AdamW state retained",
+  "dino": "frozen backbone; train existing adapters",
+  "vae": "FP32 decoder trainable with BF16 autocast; encoder and postquant conv frozen",
+  "loss": "valid pixel inverse-depth L1 + 0.5 spatial and temporal gradient L1; unclamped output",
+  "learning_rates": {
+    "lora": 1e-05,
+    "dino_adapter": 1e-05,
+    "decoder": 1e-05
+  },
+  "data": [
+    "VKITTI",
+    "TartanAir",
+    "Hypersim"
+  ],
+  "evaluation": "full KITTI652, NYUv2654, DIODE771 every500 NEW updates, steps3334/3834/4334/4834; frozen source2834 also evaluated; report only",
+  "code_sha256": "77e357165f38c62cd14727c74a97163c69ae18e051a014d7a36bc86027e12f65",
+  "memory_fix": "clear causal decoder cache after each backward; release allocator cached blocks every microbatch; expandable NPU segments",
+  "recovery": "continue new-stage last.pt including decoder optimizer; six-update probe before resume"
+}

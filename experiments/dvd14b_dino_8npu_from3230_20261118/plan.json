@@ -1,0 +1,74 @@
+{
+  "base_model": "/mnt/sfs_turbo/t00845730/Wan2.1-I2V-14B-720P",
+  "bf16_model": "/mnt/sfs_turbo/DVD/experiments/dvd14b_i2v_pair_20261116/pretrained_bf16",
+  "dino_weights": "/mnt/sfs_turbo/DVD/experiments/dino_v11_resume_20261113/dino_weights",
+  "seed": 42,
+  "height": 384,
+  "width": 672,
+  "frames": 9,
+  "lora_rank": 64,
+  "learning_rate": 3e-05,
+  "accumulation": 3,
+  "microbatch": 1,
+  "world_per_arm": 8,
+  "global_batch_per_arm": 24,
+  "max_steps": 10000,
+  "checkpoint_every": 500,
+  "dino_blocks": [
+    9,
+    19,
+    29
+  ],
+  "disk_guard_bytes": 103079215104,
+  "training": [
+    "vkitti",
+    "tartanair",
+    "hypersim",
+    "spring",
+    "mvs",
+    "unreal"
+  ],
+  "domain_schedule": "six-update cycle equal-domain counts: VKITTI T9,TartanAir T9,Hypersim/Spring/MVS/Unreal T1",
+  "regression": "deterministic single step t500; input RGB Wan latent; output disparity Wan latent; no noise/FM objective",
+  "i2v_adaptation": "retain36channel input; concatenate RGB16+observed_mask4+RGB16; real frozen CLIP first RGB; blank text embedding; no target depth in conditions",
+  "initialization": "own exact3230 model+AdamW; same LR3e-5; ranks0to7 RNG restored",
+  "evaluations": {
+    "every": 500,
+    "datasets": {
+      "KITTI": 652,
+      "NYUv2": 654,
+      "DIODE": 771
+    },
+    "protocol": "same public processed splits and per-image inverse-depth affine GT alignment as existing DVD experiments; report-only, not train/selection"
+  },
+  "source_manifests": {
+    "vkitti_videos.json": "6dc0bc05bb4e85f939bf23fd8320c50127a21d0e0ed511d751ababce07314c67",
+    "tartanair_manifest.json": "1af66a88fc9dd9d025f87aef722fc4cad0db6eecde6c37ec0cf90a1540820441",
+    "hypersim_manifest.json": "6bddd1373cbfcd6293d05114066704d23948a3453ea4faad3097d21720608ca3",
+    "validation_manifest.json": "b0169a757408995c491f1e8fc1c2347bd4cc278edfe33491de95a8b139ae19b5"
+  },
+  "total_cloud_cards": 8,
+  "resource_change": "user reallocates8cards to1.3B seven-domain training",
+  "parent_plan_sha256": "216e6822346ff10143d3ef652275025ec6d76ad9d3b33da4872013968cc9b35d",
+  "rank_accumulation": "all8 ranks3samples",
+  "gradient_normalization": "each sample loss divided3; HCCL sum/8 gives mean over24",
+  "parent_root": "/mnt/sfs_turbo/DVD/experiments/dvd14b_dino_from1500_lr3e5_20261117",
+  "comparison": "user resize16to8 preserving global24 LR3e-5 and optimizer; retain RNG for ranks0to7; sample sequence changes after world-size transition",
+  "resume_step": 3230,
+  "arms": [
+    "dino"
+  ],
+  "new_data": "/mnt/sfs_turbo/DVD/experiments/six_domain_data_20261118",
+  "representation": "inverse depth retained",
+  "dataset_change": "user adds three verified new domains; Replica excluded on user request",
+  "new_manifest_sha256": {
+    "spring": "aaa905ebf787058c92f6c24fa170f6eda244cbbf87f7d5ac6a63dcafb48d2dae",
+    "mvs": "87861af7d0fa04a3e11b776c04b9abd0f705919bbd8bbb50dd244c72a9b91079",
+    "unreal": "2e56e38147380445c91f172283e0156f075608fee68c9ac0658e2fc473bf7058"
+  },
+  "new_data_counts": {
+    "spring": 5000,
+    "mvs": 12000,
+    "unreal": 7720
+  }
+}

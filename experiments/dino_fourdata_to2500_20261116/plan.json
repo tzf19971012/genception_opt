@@ -1,0 +1,13 @@
+{
+  "source_step": 2406,
+  "target_step": 2500,
+  "world_size": 1,
+  "physical_card": 0,
+  "microbatch": 4,
+  "accumulation": 4,
+  "global_batch": 16,
+  "loss": "unchanged original latent loss",
+  "vae_frozen": true,
+  "source": "/mnt/sfs_turbo/DVD/experiments/dino_fourdata_to2500_20261116/source/trainer.pt",
+  "note": "card0 has only a zombie prior process; bounded40percent memory for this run; no unrelated process stopped"
+}

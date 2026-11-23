@@ -1,0 +1,72 @@
+{
+  "mode": "third scheme: full DVD + PiD4x + downsampled loss",
+  "training": true,
+  "cards": 8,
+  "world_size": 8,
+  "microbatch": 1,
+  "accumulation": 2,
+  "global_batch": 16,
+  "steps": 30000,
+  "lr": 3e-05,
+  "dvd_source": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_decoder_20261117/frozen_prior_step2500.pt",
+  "dvd_frozen": true,
+  "pid_initialization": "official patch16 sr4 Qwen/Wan undistilled pretrained EMA; fresh depth adaptation",
+  "pid_trainable": "full PiD+adapter+identityCPM",
+  "dvd_input_hw": [
+    384,
+    672
+  ],
+  "latent_shape": [
+    16,
+    48,
+    84
+  ],
+  "pid_input_output_hw": [
+    1536,
+    2688
+  ],
+  "loss_prediction_hw": [
+    384,
+    672
+  ],
+  "gt_hw": [
+    384,
+    672
+  ],
+  "downsample": "area; gradients pass through; score downsample before inverse depth loss",
+  "loss": "L1+2gradient on valid normalized inverse-depth target; VNL0",
+  "text_protocol": "official CHI fixed300 depth prompt",
+  "timestep": 500,
+  "augmentation": "paired flip0.5 gamma0.5 range0.8to1.2",
+  "domains": [
+    "vkitti",
+    "tartanair",
+    "hypersim",
+    "spring",
+    "mvs",
+    "unreal"
+  ],
+  "excluded": [
+    "RE10K",
+    "Replica"
+  ],
+  "evaluation_every": 500,
+  "full_evaluation": "KITTI652 NYUv2654 DIODE771; both baseline+PiD fixedRGB384x672; predictions resized to nativeGT; inverse-affine report-only",
+  "files_sha256": {
+    "augmentation.py": "86cdda2d02fdb71e7cd52ae945ca84894abf15b5e6216bf6fd3c4d4f7b4c7c83",
+    "pid_depth.py": "e675486a61aa9bf43918e71e93734b88d250b6ca7fceaefcfd580a3df4008c36",
+    "run_cloud.sh": "92001bf12e45a2a467ba9ce80577f427ea71eb5be24e832c8898b1885717ffac",
+    "training_data_base.py": "ad97e54602645bc228316288e1b396634300da88203a507cc9e2b1d5730b3ca3",
+    "vkitti_intrinsics.json": "f0d4b99f134766f5492d82f47ed76ce3407b3e8a43d6e1663dab7ee0dd133b44",
+    "dvd_prior.py": "9fcc72432a69fa028d7a7cb09266e858f7fa0bd39dcd5992c153a4e4f70338be",
+    "preflight.py": "839b4445b8db5ccc150036174fa687d046fb27574f408a2b761a43f4386e051d",
+    "training_manifest.jsonl": "de06c74351b9a8bebf69ece91430f1e94e7fc6f4c05dc8c4596e8b6b30728627",
+    "hypersim_camera_parameters.csv": "0b40e0884ba2458e7bdcdbb27de46a4ec6eacbfbbb4ef0d70188d78098cebdc9",
+    "fixed_depth_prompt_chi300.pt": "4b3913211837b8ba9f524f8f96cab7f2019404e4430c7cc57ac1f9b98c0569dc",
+    "evaluation.py": "68601bc6eb1eec56a9c4bc102189430def9ff869530bb86da7d271f8091e2d9e",
+    "training_data.py": "4348c6da2c2cf9ce172efe775c99c93df92fc1341182baf9141b34c9b0f200db",
+    "train_distributed.py": "cc56b2f234b0a84750f86c7e19d00c73e24d86a79ef1cc02d5c06591e36c7788",
+    "depth_core.py": "099936a9a037f3f6c875e0f295a882e160d342ae0395494c3fb31620d23b0e61"
+  },
+  "hypothesis": "Earlier weak PiD gains may stem from insufficient use of pretrained SR capability; preserve full-resolution DVD geometry and official PiD4x decoder, area-downsample for same-resolution supervision. Positive gains support but do not uniquely identify pretrained SR causality."
+}

@@ -1,0 +1,62 @@
+{
+  "initialization": "published DVD1.1 plus original Wan VAE; no DVD+DINO checkpoint",
+  "arms": [
+    "published_dvd",
+    "decoder_only",
+    "dit_blocks_decoder"
+  ],
+  "dino": false,
+  "dit_frozen": true,
+  "vae_encoder_frozen": true,
+  "vae_post_quant_conv_frozen": true,
+  "trainable": "VAE decoder and optional residual adapters; FP32 master parameters with BF16 autocast",
+  "blocks_zero_based": [
+    9,
+    19,
+    29
+  ],
+  "adapter": "GroupNorm1536 Conv1x1 1536to64 SiLU zeroConv64toDecoderChannels",
+  "injection": "middle[-1],upsamples[4],upsamples[8]; project before resize; preserve original causal decoder",
+  "data": "VKITTI train Scene01/02/06; TartanAir; Hypersim audited train59541; no RE10K or DINO",
+  "mode": "single-frame first-stage ablation; not a video temporal quality claim",
+  "frames": 1,
+  "resolution": [
+    384,
+    672
+  ],
+  "micro_batch": 1,
+  "accumulation": 1,
+  "effective_batch": 6,
+  "steps": 2000,
+  "decoder_lr": 1e-05,
+  "adapter_lr": 0.0001,
+  "optimizer": "AdamW weight_decay.01",
+  "loss": "masked normalized inverse-depth3channel L1 + .5 masked spatial gradient L1; no inference clamp in training",
+  "validation": "fixed8 VKITTI Scene18 samples; same for all arms; checkpoint50 and500 milestone; external full test report-only",
+  "seed": 42,
+  "sampling": "both trained arms receive identical samples and frozen DVD predictions in same process",
+  "source_hashes": {
+    "/mnt/sfs_turbo/DVD/experiments/dvd-decoder-ablation-20261115/experiment.py": "b6cd346e3c16fa8d81a64837778129b45be6f259e5845df6d2658ef64a9eb0d6",
+    "/mnt/sfs_turbo/DVD/experiments/dvd-decoder-ablation-20261115/data.py": "36d0ac5f97fc65675486a886e6fc44a7c24b2002dfdf4caba9466694f1a1fed8",
+    "/mnt/sfs_turbo/DVD/experiments/dvd-decoder-ablation-20261115/frozen_loaders.py": "d351e3a92e6cfc98401299b6a2ee441e76c2fb92b397fe5b69cf0496e68a7b36",
+    "/mnt/sfs_turbo/DVD/experiments/dvd-decoder-ablation-20261115/vkitti_videos.json": "6dc0bc05bb4e85f939bf23fd8320c50127a21d0e0ed511d751ababce07314c67",
+    "/mnt/sfs_turbo/DVD/experiments/dvd-decoder-ablation-20261115/tartanair_manifest.json": "1af66a88fc9dd9d025f87aef722fc4cad0db6eecde6c37ec0cf90a1540820441",
+    "/mnt/sfs_turbo/DVD/experiments/dvd-decoder-ablation-20261115/hypersim_manifest.json": "6bddd1373cbfcd6293d05114066704d23948a3453ea4faad3097d21720608ca3",
+    "/mnt/sfs_turbo/DVD/experiments/dvd-decoder-ablation-20261115/validation_manifest.json": "b0169a757408995c491f1e8fc1c2347bd4cc278edfe33491de95a8b139ae19b5",
+    "/mnt/sfs_turbo/DVD/diffsynth/models/wan_video_vae.py": "7f6e99346956e6798fb42738183b1e576491d3e1be792ff29ea74950e3ffbfa5",
+    "/mnt/sfs_turbo/DVD/diffsynth/models/wan_video_dit.py": "627ad7421eeea53d58c2df66480c656f536886db50a6d5d41ae9c3e14457fb36",
+    "/mnt/sfs_turbo/DVD/diffsynth/pipelines/wan_video_new_determine.py": "59c98103aca88b82dcdab2c08d5d9eb69159c5b489405d0ac4454c21ddc83dd5",
+    "/mnt/sfs_turbo/DVD/ckpt/model_config.yaml": "affd87f7d98fd3bc7837577f39cba0e72ced490786436528d0a7aabb0f8d30d4"
+  },
+  "world_size": 6,
+  "devices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+  ],
+  "training_mode": "six-rank HCCL; paired arms share frozen DVD; FP32 averaged gradients",
+  "single_frame_unused_parameters": "temporal upsample time_conv frozen for both arms"
+}

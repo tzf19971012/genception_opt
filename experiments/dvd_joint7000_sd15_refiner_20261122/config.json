@@ -1,0 +1,27 @@
+{
+  "pretrained_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+  "pretrained_repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "source_step": 7000,
+  "source": "/mnt/sfs_turbo/DVD/experiments/dvd_joint7000_sd15_refiner_20261122/frozen_joint7000.pt",
+  "parameters": 859532484,
+  "steps": 2000,
+  "world": 2,
+  "microbatch": 1,
+  "accumulation": 8,
+  "global_batch": 16,
+  "lr": 1e-05,
+  "warmup": 100,
+  "domains": {
+    "vkitti": 320,
+    "tartanair": 738,
+    "hypersim": 59541,
+    "spring": 5000,
+    "mvs": 12000,
+    "unreal": 7720
+  },
+  "loss": "inverse p2/p98 L1+2 gradient",
+  "baseline": "frozen joint7000 raw3channel clamp then mean",
+  "residual": "SD1.5 pretrained U-Net full finetune; fixed t500 clean coarse SD VAE latent plus RGB SD VAE latent; original4 input channels preserved added4 zero; zero latent residual output head; frozen SD VAE differential decode plus coarse pixel skip; single deterministic pass; no final clamp; not a BetterDepth reproduction",
+  "evaluation": "paired full KITTI652 NYU654 DIODE771 every500; same affine inverse alignment",
+  "manifest_sha256": "de06c74351b9a8bebf69ece91430f1e94e7fc6f4c05dc8c4596e8b6b30728627"
+}

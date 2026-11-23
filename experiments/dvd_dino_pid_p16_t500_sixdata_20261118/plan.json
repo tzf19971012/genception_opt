@@ -1,0 +1,50 @@
+{
+  "patch_size": 16,
+  "normalized_timestep": 0.5,
+  "network_timestep": 500.0,
+  "timestep_scale": 1000.0,
+  "timestep_dtype": "float32",
+  "first_stage": "frozen DVD+DINO step2500",
+  "input_resolution": [
+    384,
+    672
+  ],
+  "prediction": "direct normalized inverse depth",
+  "loss": "L1+2gradient, noVNL",
+  "domains": {
+    "vkitti": 320,
+    "tartanair": 738,
+    "hypersim": 59541,
+    "spring": 5000,
+    "mvs": 12000,
+    "unreal": 7720
+  },
+  "world_size": 8,
+  "microbatch": 8,
+  "accumulation": 1,
+  "global_batch": 64,
+  "lr": 3e-05,
+  "steps": 30000,
+  "seed": 42,
+  "eval_every": 500,
+  "initialization": "fresh official PiD, fresh identity CPM, fresh AdamW; no old depth checkpoint loaded",
+  "source_checkpoint": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_decoder_20261117/frozen_prior_step2500.pt",
+  "first_stage_selection": "1.3B DVD+DINO four-training-domain step2500; retained frozen",
+  "sixdata_acceptance": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_p16_t500_sixdata_20261118/sixdata_loader_acceptance.json",
+  "replaces_job": "9080810e-aaf0-46ae-870c-bf1c2200c74f",
+  "files_sha256": {
+    "pid_depth.py": "d615ffb870dbc2094d3b80487ae79f4d808ac78632ee123103998303d78a2d21",
+    "run_cloud.sh": "cea4bd4311c99c546cc6b14cf90d4987a6491260fb94d90277d12575203cb7f9",
+    "dvd_prior.py": "9fcc72432a69fa028d7a7cb09266e858f7fa0bd39dcd5992c153a4e4f70338be",
+    "hypersim_camera_parameters.csv": "0b40e0884ba2458e7bdcdbb27de46a4ec6eacbfbbb4ef0d70188d78098cebdc9",
+    "evaluation.py": "bf413d9f4e2a56b45e2b514c152b7678985c3817f64f337337a8dc118d9cd332",
+    "training_data.py": "ad97e54602645bc228316288e1b396634300da88203a507cc9e2b1d5730b3ca3",
+    "train_distributed.py": "6f5f7036587ed7f1b1766a6828a696f3e4cb166dda52099b1aa3e68adc646d2f",
+    "depth_core.py": "1476fabd9e2f1dad68ae9a071f568147d964933a0a5b3ff384f1f9d88cd16c2e",
+    "vkitti_intrinsics.json": "f0d4b99f134766f5492d82f47ed76ce3407b3e8a43d6e1663dab7ee0dd133b44"
+  },
+  "inputs_sha256": {
+    "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_p16_t500_sixdata_20261118/training_manifest.jsonl": "de06c74351b9a8bebf69ece91430f1e94e7fc6f4c05dc8c4596e8b6b30728627",
+    "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_decoder_20261117/fixed_depth_prompt.pt": "d76902780ec0021eeda23528630ca92afe18e4959ca5fde4dfc91706e0aac9cb"
+  }
+}

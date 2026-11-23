@@ -1,0 +1,48 @@
+{
+  "mode": "full Wan VAE decoder pixel finetune",
+  "cards": 8,
+  "world_size": 8,
+  "microbatch": 2,
+  "global_batch": 16,
+  "steps": 30000,
+  "lr": 1e-06,
+  "source_dvd": "/mnt/sfs_turbo/DVD/experiments/dvd_dino_pid_decoder_20261117/frozen_prior_step2500.pt",
+  "source_step": 2500,
+  "trainable": "entire Wan VAE decoder FP32 master with BF16 autocast, no LoRA",
+  "frozen": "DVD including DiT LoRA+DINO adapter, DINO backbone, VAE encoder and postquant conv2",
+  "loss": "pixel masked normalized inverse-depth L1+2gradient; latent loss0; no training clamp",
+  "training_rgb_gt_hw": [
+    384,
+    672
+  ],
+  "domains": [
+    "vkitti",
+    "tartanair",
+    "hypersim",
+    "spring",
+    "mvs",
+    "unreal"
+  ],
+  "augmentation": "paired flip0.5 RGB gamma0.5 range0.8to1.2",
+  "evaluation_every": 500,
+  "checkpoint_retention": "latest one",
+  "evaluation": "same frozen latent, trained vs original VAE decoder; fixedinput384x672 score bilinear to nativeGT; same inverse-affine as third scheme",
+  "old_experiment_difference": "earlier decoder pixel runs jointly trained LoRA/DINO adapters/decoder at1e-5 on3/4domains; this freezes DVD and trains decoder-only at1e-6 on same6domains as PiD",
+  "files_sha256": {
+    "augmentation.py": "9bbca3adbf3b5c6b681381b2e1272c55ecaa8ab5f36394d25348ef09e71f6f1a",
+    "run_cloud.sh": "e616d832d2f4e56ad72c095ec2b3e4025a382716c571198d29b52f140ffb07ed",
+    "training_data_base.py": "ad97e54602645bc228316288e1b396634300da88203a507cc9e2b1d5730b3ca3",
+    "vkitti_intrinsics.json": "f0d4b99f134766f5492d82f47ed76ce3407b3e8a43d6e1663dab7ee0dd133b44",
+    "dvd_prior.py": "9fcc72432a69fa028d7a7cb09266e858f7fa0bd39dcd5992c153a4e4f70338be",
+    "preflight.py": "96efe1edeb18aea39c8e942ca02fc3db5b127e322be966f8f0d84372bfea29f0",
+    "training_manifest.jsonl": "de06c74351b9a8bebf69ece91430f1e94e7fc6f4c05dc8c4596e8b6b30728627",
+    "hypersim_camera_parameters.csv": "0b40e0884ba2458e7bdcdbb27de46a4ec6eacbfbbb4ef0d70188d78098cebdc9",
+    "evaluation.py": "010d1e8fd3dd6382188fc0636e30fbf51d12abf45eeff773aedab500832a70ba",
+    "training_data.py": "4348c6da2c2cf9ce172efe775c99c93df92fc1341182baf9141b34c9b0f200db",
+    "train.py": "225a1a6386f87494a6d067e5f927d71629ea8246efe13c73b8075112fa80aa8e",
+    "model.py": "97be6108486a93fc482a4a9aed2c00c9d189bfee9f58fe895fd904e8b3c3657e",
+    "depth_core.py": "099936a9a037f3f6c875e0f295a882e160d342ae0395494c3fb31620d23b0e61"
+  },
+  "baseline_precision": "original BF16 decoder without AMP, matching original Wan VAE inference; training decoder FP32 master with BF16 AMP",
+  "schema_smoke": "passed full read/resize/GT metrics and aggregation on1 real sample each KITTI/NYU/DIODE with CPU dummy predictions; test is separate from experiment metrics"
+}

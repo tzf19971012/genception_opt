@@ -1,0 +1,28 @@
+{
+  "initialization": "published DVD1.1 and frozen pretrained DINO; zero-init adapters and fresh AdamW; no3/4data checkpoint",
+  "datasets": [
+    "VKITTI",
+    "TartanAir",
+    "Hypersim",
+    "RE10K",
+    "DL3DV"
+  ],
+  "dl3dv_scenes": 989,
+  "dl3dv_frames": 336507,
+  "loss": "original latent MSE +0.5 latent spatial/temporal gradient L1",
+  "vae_frozen": true,
+  "dit_lora_rank": 512,
+  "lr": 1e-05,
+  "world_size": 8,
+  "microbatch": 2,
+  "accumulation": 1,
+  "global_batch": 16,
+  "steps": 2000,
+  "evaluate_every": 500,
+  "evaluation": {
+    "KITTI": 652,
+    "NYUv2": 654,
+    "DIODE": 771
+  },
+  "code_sha256": "5fd3423c658b8e6f0cfbf699566a3b4890d3dd160b9933e1be72f3e6ac909a96"
+}

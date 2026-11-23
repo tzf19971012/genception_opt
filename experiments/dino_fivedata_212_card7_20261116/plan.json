@@ -1,0 +1,39 @@
+{
+  "initialization": "published DVD1.1 and frozen pretrained DINO; zero-init adapters and fresh AdamW; no3/4data checkpoint",
+  "datasets": [
+    "VKITTI",
+    "TartanAir",
+    "Hypersim",
+    "RE10K",
+    "DL3DV"
+  ],
+  "dl3dv_scenes": 989,
+  "dl3dv_frames": 336507,
+  "loss": "original latent MSE +0.5 latent spatial/temporal gradient L1",
+  "vae_frozen": true,
+  "dit_lora_rank": 512,
+  "lr": 1e-05,
+  "world_size": 4,
+  "microbatch": 2,
+  "accumulation": 2,
+  "global_batch": 16,
+  "steps": 2000,
+  "evaluate_every": 500,
+  "evaluation": {
+    "KITTI": 652,
+    "NYUv2": 654,
+    "DIODE": 771
+  },
+  "code_sha256": "2760473cbf474dc58b9353a62f5251128caadfc5ca5c5048b3db8b60ee54b268",
+  "host": "1.95.113.212",
+  "launch_type": "SSH local training",
+  "source_directory": "/mnt/sfs_turbo/DVD/experiments/dino_fivedata_fresh_20261116",
+  "note": "Same global batch and domain cycle; execution and random sampling differ from eight-rank plan",
+  "physical_cards": [
+    1,
+    2,
+    6,
+    7
+  ],
+  "memory_fraction": 0.4
+}

@@ -1,0 +1,41 @@
+{
+  "DIODE": {
+    "dataset": "DIODE",
+    "arm": "da3",
+    "model": "da3",
+    "step": "0",
+    "status": "complete",
+    "progress": "771/771",
+    "absrel": "0.059255547169227735",
+    "delta1": "0.9530028167877326",
+    "rmse": "2.7996743064375558",
+    "seconds": "0.16577409646545094",
+    "output": "/mnt/sfs_turbo/DVD/experiments/full_benchmark_20261115/baselines/da3/step0/DIODE"
+  },
+  "KITTI": {
+    "dataset": "KITTI",
+    "arm": "da3",
+    "model": "da3",
+    "step": "0",
+    "status": "complete",
+    "progress": "652/652",
+    "absrel": "0.06268284230597901",
+    "delta1": "0.96017530675042",
+    "rmse": "3.0797370328849643",
+    "seconds": "0.1644351376346284",
+    "output": "/mnt/sfs_turbo/DVD/experiments/full_benchmark_20261115/baselines/da3/step0/KITTI"
+  },
+  "NYUv2": {
+    "dataset": "NYUv2",
+    "arm": "da3",
+    "model": "da3",
+    "step": "0",
+    "status": "complete",
+    "progress": "654/654",
+    "absrel": "0.04072792624913497",
+    "delta1": "0.9788515312855351",
+    "rmse": "0.17433956742863155",
+    "seconds": "0.3958356121629021",
+    "output": "/mnt/sfs_turbo/DVD/experiments/full_benchmark_20261115/baselines/da3/step0/NYUv2"
+  }
+}

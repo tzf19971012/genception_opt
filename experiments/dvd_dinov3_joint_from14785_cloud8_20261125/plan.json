@@ -1,0 +1,23 @@
+{
+  "stage1_stop": 14785,
+  "cards": 8,
+  "global_batch": 16,
+  "lr": 1e-06,
+  "steps": 30000,
+  "trainable": [
+    "full VAE decoder",
+    "DiT LoRA"
+  ],
+  "frozen": [
+    "DINOv3 backbone",
+    "DINOv3 adapters",
+    "DiT base",
+    "VAE encoder and postquant"
+  ],
+  "loss": "pixel inverse-depth masked L1 + 2 multiscale gradient",
+  "evaluation_every": 500,
+  "resolution": [
+    384,
+    672
+  ]
+}

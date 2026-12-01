@@ -32,4 +32,32 @@ Required external artifacts include:
 
 The original shared dependency directories (including `cloud_deps`) are not copied. Scripts do not install environments automatically. Existing general DVD code and historical data-preparation implementations remain in this repository; server-local generated manifests must be recreated or supplied separately.
 
-No training logs, checkpoints, dataset files or evaluation result tables are added by this branch.
+Training checkpoints and full evaluation summaries are hosted on Hugging Face.
+
+## 实验结果
+
+以下为全量单图深度评测的 AbsRel，越低越好。KITTI 652 张、NYUv2 654 张、DIODE 771 张。两组 DVD 使用 384×672 输入，DA3-Giant 使用已有基线评测记录。
+
+| 方法 | KITTI ↓ | NYUv2 ↓ | DIODE ↓ |
+|---|---:|---:|---:|
+| DVD＋DINOv2＋SD1.5 Refiner（30,000 步） | 0.07433 | 0.04942 | 0.06247 |
+| DVD＋DINOv3 联合训练（28,500 步，同轮底座） | 0.06843 | 0.05171 | 0.05944 |
+| DVD＋DINOv3＋SD1.5 Refiner（10,000 步） | 0.06866 | 0.05051 | **0.05923** |
+| DA3-Giant | **0.06268** | **0.04073** | 0.05926 |
+
+在 DINOv3 底座上，Refiner 使 NYUv2 的 AbsRel 相对下降约 2.3%，DIODE 小幅改善，KITTI 略有回退。与 DINOv2＋Refiner 相比，DINOv3＋Refiner 在 KITTI 和 DIODE 上更好，在 NYUv2 上略逊。DIODE 上与 DA3-Giant 的差值约为 0.00002。
+
+## Experimental results
+
+The table reports AbsRel on the full single-image depth benchmarks. Lower is better. KITTI, NYUv2, and DIODE contain 652, 654, and 771 images, respectively. The DVD runs use 384×672 inputs. The DA3-Giant numbers are from the existing baseline evaluation.
+
+| Method | KITTI ↓ | NYUv2 ↓ | DIODE ↓ |
+|---|---:|---:|---:|
+| DVD + DINOv2 + SD1.5 Refiner (30,000 steps) | 0.07433 | 0.04942 | 0.06247 |
+| Joint DVD + DINOv3 (28,500 steps, paired baseline) | 0.06843 | 0.05171 | 0.05944 |
+| DVD + DINOv3 + SD1.5 Refiner (10,000 steps) | 0.06866 | 0.05051 | **0.05923** |
+| DA3-Giant | **0.06268** | **0.04073** | 0.05926 |
+
+On the DINOv3 baseline, the refiner reduces NYUv2 AbsRel by about 2.3% relative, slightly improves DIODE, and slightly worsens KITTI. Compared with the DINOv2 refiner run, the DINOv3 refiner scores better on KITTI and DIODE and slightly worse on NYUv2. Its DIODE score is within about 0.00002 of DA3-Giant.
+
+[Checkpoints and evaluation summaries](https://huggingface.co/atian111/dvd-dinov3-sd15-refiner)
